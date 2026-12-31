@@ -1,0 +1,53 @@
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: student-ai-redis
+    restart: unless-stopped
+
+  ai:
+    build:
+      context: ./apps/ai
+      dockerfile: Dockerfile
+    container_name: student-ai-service
+    environment:
+      - PORT=8000
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - MODEL_TYPE=bert
+      - BERT_MODEL_DIR=models/bert_intent_classifier_v3
+    volumes:
+      - ./apps/ai/models:/app/models:ro
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    container_name: student-api-backend
+    environment:
+      - PORT=3001
+      - NODUENEST_DATABASE_URL=${NODUENEST_DATABASE_URL}
+      - NODUEBOT_DATABASE_URL=${NODUEBOT_DATABASE_URL}
+      - REDIS_URL=redis://redis:6379
+      - PYTHON_AI_URL=http://ai:8000
+      - NODE_ENV=production
+      - JWT_SECRET=${JWT_SECRET:?Set a random JWT_SECRET of at least 32 characters}
+      - CORS_ORIGIN=${PUBLIC_WEB_URL:-http://localhost:5173}
+      - PUBLIC_WEB_URL=${PUBLIC_WEB_URL:-http://localhost:5173}
+      - COOKIE_SECURE=${COOKIE_SECURE:-true}
+      - EMAIL_DELIVERY_URL=${EMAIL_DELIVERY_URL:-}
+      - EMAIL_DELIVERY_TOKEN=${EMAIL_DELIVERY_TOKEN:-}
+    depends_on:
+      - redis
+      - ai
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    container_name: student-web-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+    restart: unless-stopped

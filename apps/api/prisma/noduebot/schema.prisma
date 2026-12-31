@@ -1,0 +1,93 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../src/generated/noduebot"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("NODUEBOT_DATABASE_URL")
+}
+
+// Pass-through models — exist in DB from root schema, kept to prevent data loss on db push.
+// No relations: these tables have foreign keys referencing the NoDueNest DB, not this one.
+model Student {
+  id                 String              @id @default(uuid())
+  name               String
+  rollNumber         String              @unique
+  department         String
+  semester           Int
+  createdAt          DateTime            @default(now())
+}
+
+model Subject {
+  id         String @id @default(uuid())
+  name       String
+  code       String
+  department String
+  semester   Int
+}
+
+model Attendance {
+  id         String   @id @default(uuid())
+  studentId  String
+  subjectId  String
+  percentage Float
+  updatedAt  DateTime @updatedAt
+}
+
+model InternalMark {
+  id             String   @id @default(uuid())
+  studentId      String
+  subjectId      String
+  mark           Float
+  maxMark        Float
+  assessmentType String
+  updatedAt      DateTime @updatedAt
+}
+
+model RecommendationLog {
+  id              String   @id @default(uuid())
+  studentId       String
+  query           String
+  detectedIntent  String
+  agentsUsed      String[]
+  fusedResponse   Json
+  confidenceScore Float
+  studyPlan       Json?
+  createdAt       DateTime @default(now())
+  @@index([studentId])
+}
+
+model MockTest {
+  submittedAt DateTime?
+  id          String         @id @default(uuid())
+  studentId   String
+  subjectId   String
+  subjectCode String
+  subjectName String
+  weakTopics  String[]
+  totalQ      Int
+  score       Int
+  maxScore    Int
+  percentage  Float
+  timeTaken   Int
+  createdAt   DateTime       @default(now())
+  questions   MockQuestion[]
+  @@index([studentId])
+  @@index([studentId, subjectCode])
+}
+
+model MockQuestion {
+  id            String   @id @default(uuid())
+  mockTestId    String
+  mockTest      MockTest @relation(fields: [mockTestId], references: [id])
+  questionText  String
+  options       String[]
+  correctAnswer Int
+  studentAnswer Int?
+  isCorrect     Boolean?
+  explanation   String
+  topic         String
+  difficulty    String
+  @@index([mockTestId])
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "intent": "academic_performance",
+    "static_agents": 6,
+    "dynamic_agents": 2,
+    "agent_reduction_pct": 66.7,
+    "static_latency_ms": 3.07,
+    "dynamic_sequential_ms": 0.0,
+    "dynamic_parallel_ms": 0.0,
+    "speedup_parallel_vs_sequential": null
+  },
+  {
+    "intent": "study_plan",
+    "static_agents": 6,
+    "dynamic_agents": 2,
+    "agent_reduction_pct": 66.7,
+    "static_latency_ms": 1.0,
+    "dynamic_sequential_ms": 0.0,
+    "dynamic_parallel_ms": 0.0,
+    "speedup_parallel_vs_sequential": null
+  },
+  {
+    "intent": "academic_risk",
+    "static_agents": 6,
+    "dynamic_agents": 2,
+    "agent_reduction_pct": 66.7,
+    "static_latency_ms": 0.0,
+    "dynamic_sequential_ms": 1.0,
+    "dynamic_parallel_ms": 0.0,
+    "speedup_parallel_vs_sequential": null
+  }
+]

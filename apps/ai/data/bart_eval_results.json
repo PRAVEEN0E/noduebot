@@ -1,0 +1,43 @@
+{
+  "accuracy": 0.4888888888888889,
+  "precision": 0.4636904761904761,
+  "recall": 0.4999999999999999,
+  "f1": 0.4575974025974025,
+  "per_class_f1": {
+    "ACADEMIC_QUERY": 0.0,
+    "ATTENDANCE_QUERY": 0.5,
+    "MARK_ANALYSIS": 0.0,
+    "STUDY_PLAN": 0.8,
+    "CAREER_GUIDANCE": 0.5,
+    "ROADMAP_REQUEST": 0.5714285714285714,
+    "PERFORMANCE_ANALYSIS": 0.5454545454545454,
+    "RESOURCE_RECOMMENDATION": 0.36363636363636365,
+    "EXAM_PREPARATION": 0.75,
+    "GENERAL_QUERY": 0.5454545454545454
+  },
+  "test_samples": 45,
+  "prediction_distribution": {
+    "9": 6,
+    "7": 6,
+    "5": 3,
+    "6": 7,
+    "0": 3,
+    "3": 6,
+    "8": 3,
+    "4": 3,
+    "1": 8
+  },
+  "secondary_gt_total": 13,
+  "secondary_predicted_total": 38,
+  "secondary_prediction_distribution": {
+    "ACADEMIC_QUERY": 12,
+    "MARK_ANALYSIS": 2,
+    "ATTENDANCE_QUERY": 7,
+    "RESOURCE_RECOMMENDATION": 4,
+    "PERFORMANCE_ANALYSIS": 6,
+    "STUDY_PLAN": 4,
+    "CAREER_GUIDANCE": 2,
+    "GENERAL_QUERY": 1
+  },
+  "runtime_s": 278.3
+}

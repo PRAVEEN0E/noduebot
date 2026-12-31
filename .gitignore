@@ -1,0 +1,40 @@
+# --- Dependencies ---
+node_modules/
+
+# --- Build outputs ---
+dist/
+build/
+.next/
+out/
+
+# --- Environment & secrets ---
+.env
+.env.*
+!.env.example
+*.local
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- ML artifacts ---
+apps/ai/models/
+/models/
+
+# --- Datasets ---
+datasets/
+
+# --- Logs & OS ---
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tmp*
+*.dll.node.tmp*
+
+# --- Editors ---
+.vscode/
+.idea/

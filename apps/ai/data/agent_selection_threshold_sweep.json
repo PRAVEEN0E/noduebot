@@ -1,0 +1,32 @@
+{
+  "0.5": {
+    "precision": 0.5333,
+    "recall": 0.9436,
+    "unnecessary_activation_rate": 0.9385,
+    "avg_agents": 3.68
+  },
+  "0.55": {
+    "precision": 0.5795,
+    "recall": 0.9795,
+    "unnecessary_activation_rate": 0.8923,
+    "avg_agents": 3.55
+  },
+  "0.6": {
+    "precision": 0.6487,
+    "recall": 0.9923,
+    "unnecessary_activation_rate": 0.8,
+    "avg_agents": 3.26
+  },
+  "0.65": {
+    "precision": 0.7064,
+    "recall": 0.9923,
+    "unnecessary_activation_rate": 0.6769,
+    "avg_agents": 3.03
+  },
+  "0.7": {
+    "precision": 0.8115,
+    "recall": 0.9923,
+    "unnecessary_activation_rate": 0.4615,
+    "avg_agents": 2.66
+  }
+}

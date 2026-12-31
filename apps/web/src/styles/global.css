@@ -1,0 +1,122 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  background: var(--s0);
+  font-family: var(--font-ui);
+  color: var(--t0);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--b2); border-radius: 4px; }
+
+/* Page transition */
+.page-enter {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+.page-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+.page-exit-active {
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+/* Skeleton pulse */
+@keyframes pulse {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 0.55; }
+}
+
+/* Chat message entrance */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.msg-enter {
+  animation: slideUp 250ms ease-out forwards;
+}
+
+/* Dot animation */
+@keyframes dots {
+  0%   { content: '·'; }
+  33%  { content: '··'; }
+  66%  { content: '···'; }
+  100% { content: '·'; }
+}
+
+/* Data label (uppercase, tracked, muted) */
+.data-label {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--t2);
+  text-transform: uppercase;
+}
+
+/* Sidebar nav links */
+.nav-link {
+  border-left: 2px solid transparent;
+  padding-left: 10px !important;
+}
+.nav-link:hover {
+  background: var(--s4);
+  color: var(--t0);
+}
+.nav-link-active,
+.nav-link-active:hover {
+  color: var(--t0);
+  background: var(--accent-bg);
+  border-left: 2px solid var(--accent);
+  padding-left: 8px !important;
+}
+
+/* Keyboard focus visibility */
+.nav-link:focus-visible,
+.send-btn:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Chat send button */
+.send-btn {
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-dim);
+  cursor: pointer;
+  transition: background 150ms, transform 80ms, opacity 150ms;
+}
+.send-btn svg { color: var(--accent); }
+.send-btn:hover:not(:disabled) { background: var(--accent); }
+.send-btn:hover:not(:disabled) svg { color: var(--s0); }
+.send-btn:active:not(:disabled) { transform: scale(0.95); }
+.send-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+/* Quiz — responsive */
+@media (max-width: 1024px) {
+  .quiz-selection { padding: 36px 32px !important; }
+  .quiz-taking-header,
+  .quiz-taking-nav { padding-left: 32px !important; padding-right: 32px !important; }
+  .quiz-taking-body { padding-left: 32px !important; padding-right: 32px !important; }
+}
+
+@media (max-width: 768px) {
+  .quiz-selection { padding: 28px 20px !important; }
+  .quiz-taking-header,
+  .quiz-taking-nav { padding-left: 20px !important; padding-right: 20px !important; }
+  .quiz-taking-body { padding: 24px 20px 100px !important; }
+  .quiz-taking-nav { left: 0 !important; }
+  .quiz-cta { width: 100% !important; }
+}

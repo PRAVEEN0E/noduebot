@@ -1,0 +1,525 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../src/generated/noduenest"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("NODUENEST_DATABASE_URL")
+}
+
+model Subject {
+  id             String           @id @default(uuid())
+  name           String
+  code           String
+  type           SubjectType      @default(FULL_THEORY)
+  createdAt      DateTime         @default(now())
+  createdById    String?
+  collegeId      String?
+  syllabusText   String?
+  semester       Int?             @default(4)
+  examDate       String?
+  examSession    String?          @default("FN")
+  deletedAt      DateTime?
+  Assignment     Assignment[]
+  Evaluation     Evaluation[]
+  ExamAttendance ExamAttendance[]
+  Material       Material[]
+  StaffSubject   StaffSubject[]
+  StudentQuery   StudentQuery[]
+  StudentSubject StudentSubject[]
+  College        College?         @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  User           User?            @relation(fields: [createdById], references: [id])
+
+  @@unique([code, collegeId])
+}
+
+model Announcement {
+  id            String    @id
+  title         String
+  content       String
+  type          String
+  priority      Int       @default(1)
+  createdById   String
+  createdAt     DateTime  @default(now())
+  expiresAt     DateTime?
+  collegeId     String?
+  deletedAt     DateTime?
+  cancelledAt   DateTime?
+  cancelledById String?
+  publishedAt   DateTime?
+  scheduledAt   DateTime?
+  status        String    @default("PUBLISHED")
+  College       College?  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  User          User      @relation(fields: [createdById], references: [id], onDelete: Cascade)
+
+  @@index([collegeId])
+  @@index([createdById])
+  @@index([deletedAt])
+}
+
+model ApiKey {
+  id                 String    @id
+  name               String
+  keyPrefix          String
+  keyHash            String    @unique
+  userId             String
+  collegeId          String?
+  permissions        String[]
+  lastUsedAt         DateTime?
+  expiresAt          DateTime?
+  active             Boolean   @default(true)
+  createdAt          DateTime  @default(now())
+  lastIp             String?
+  lastRoute          String?
+  lastStatus         Int?
+  lastSuccessAt      DateTime?
+  lastUserAgent      String?
+  rateLimitMax       Int?
+  rateLimitWindowSec Int?
+  requestCount       Int       @default(0)
+  College            College?  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  User               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([active])
+  @@index([keyHash])
+  @@index([userId])
+}
+
+model Assignment {
+  id           String   @id
+  studentId    String
+  subjectId    String
+  fileUrl      String
+  aiFeedback   String?
+  submittedAt  DateTime @default(now())
+  fileSize     Int?
+  mimeType     String?
+  originalName String?
+  User         User     @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  Subject      Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@index([studentId])
+  @@index([studentId, subjectId])
+  @@index([subjectId])
+}
+
+model AuditLog {
+  id        String   @id
+  action    String
+  details   String
+  userId    String
+  userEmail String
+  collegeId String?
+  createdAt DateTime @default(now())
+  ip        String?
+  userAgent String?
+  College   College? @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  User      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([collegeId])
+  @@index([userId])
+}
+
+model College {
+  id                String         @id
+  name              String
+  domain            String?
+  createdAt         DateTime       @default(now())
+  logoUrl           String?
+  primaryColor      String?        @default("#7c3aed")
+  secondaryColor    String?        @default("#a855f7")
+  affiliationText   String?        @default("(An Autonomous Institution, affiliated to Anna University)")
+  controllerName    String?        @default("M. Arulselvan")
+  principalName     String?        @default("P. Velavan")
+  workflow          Json?
+  isMaintenanceMode Boolean        @default(false)
+  deletedAt         DateTime?
+  Announcement      Announcement[]
+  ApiKey            ApiKey[]
+  AuditLog          AuditLog[]
+  CustomRole        CustomRole[]
+  RiskScore         RiskScore[]
+  RiskSnapshot      RiskSnapshot[]
+  Subject           Subject[]
+  User              User[]
+
+  @@index([deletedAt])
+}
+
+model CustomRole {
+  id          String   @id
+  name        String
+  description String?
+  permissions Json
+  createdAt   DateTime @default(now())
+  collegeId   String
+  College     College  @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  User        User[]
+
+  @@unique([name, collegeId])
+}
+
+model Evaluation {
+  id                              String    @id
+  studentId                       String
+  subjectId                       String
+  staffId                         String?
+  cat1                            Int?
+  cat2                            Int?
+  cat3                            Int?
+  assignment1                     Int?
+  assignment2                     Int?
+  assignment3                     Int?
+  assignment4                     Int?
+  assignment5                     Int?
+  activity1                       Int?      @default(0)
+  activity2                       Int?      @default(0)
+  modelLabMarks                   Int?
+  attendancePercent               Float     @default(0)
+  internalMarksTotal              Float     @default(0)
+  staffApproved                   Boolean   @default(false)
+  approvedAt                      DateTime?
+  remedial1                       Int?
+  remedial2                       Int?
+  remedial3                       Int?
+  aiPrediction                    String?
+  rejectedAt                      DateTime?
+  rejectionReason                 String?
+  staffRejected                   Boolean   @default(false)
+  User_Evaluation_staffIdToUser   User?     @relation("Evaluation_staffIdToUser", fields: [staffId], references: [id], onDelete: Cascade)
+  User_Evaluation_studentIdToUser User      @relation("Evaluation_studentIdToUser", fields: [studentId], references: [id], onDelete: Cascade)
+  Subject                         Subject   @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@unique([studentId, subjectId])
+  @@index([staffId, staffApproved])
+  @@index([staffId, staffRejected])
+  @@index([studentId, staffApproved])
+  @@index([subjectId, staffId])
+}
+
+model ExamAttendance {
+  id                                    String   @id
+  studentId                             String
+  subjectId                             String
+  scannedById                           String
+  scannedAt                             DateTime @default(now())
+  verified                              Boolean  @default(true)
+  session                               String
+  date                                  String
+  User_ExamAttendance_scannedByIdToUser User     @relation("ExamAttendance_scannedByIdToUser", fields: [scannedById], references: [id], onDelete: Cascade)
+  User_ExamAttendance_studentIdToUser   User     @relation("ExamAttendance_studentIdToUser", fields: [studentId], references: [id], onDelete: Cascade)
+  Subject                               Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@unique([studentId, subjectId, date, session])
+}
+
+model FeeRecord {
+  id               String    @id
+  studentId        String    @unique
+  feeBalance       Float     @default(0)
+  feeClearedAuto   Boolean   @default(false)
+  feeClearedManual Boolean   @default(false)
+  clearedAt        DateTime?
+  User             User      @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([feeBalance])
+  @@index([feeClearedAuto])
+}
+
+model HallTicket {
+  id               String    @id
+  studentId        String    @unique
+  isUnlocked       Boolean   @default(false)
+  pdfUrl           String?
+  generatedAt      DateTime?
+  qrCodeData       String?
+  verificationCode String?   @unique
+  User             User      @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([studentId, isUnlocked])
+}
+
+model License {
+  id           String    @id
+  key          String    @unique
+  customerName String
+  email        String?
+  plan         String    @default("PRO")
+  seats        Int       @default(10)
+  status       String    @default("ACTIVE")
+  issuedAt     DateTime  @default(now())
+  expiresAt    DateTime?
+  maxColleges  Int       @default(1)
+  features     Json?
+  createdAt    DateTime  @default(now())
+
+  @@index([status])
+}
+
+model LoginHistory {
+  id        String   @id
+  userId    String
+  email     String
+  role      Role
+  collegeId String?
+  success   Boolean  @default(true)
+  ip        String?
+  userAgent String?
+  browser   String?
+  device    String?
+  os        String?
+  reason    String?
+  createdAt DateTime @default(now())
+  User      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([collegeId])
+  @@index([createdAt])
+  @@index([success])
+  @@index([userId])
+}
+
+model Material {
+  id           String   @id
+  title        String
+  description  String?
+  fileUrl      String
+  fileType     String
+  category     String
+  subjectId    String
+  uploadedById String
+  createdAt    DateTime @default(now())
+  mimeType     String?
+  originalName String?
+  Subject      Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  User         User     @relation(fields: [uploadedById], references: [id])
+
+  @@index([subjectId, category])
+  @@index([subjectId])
+  @@index([uploadedById])
+}
+
+model Notification {
+  id        String   @id
+  userId    String
+  title     String
+  message   String
+  type      String
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+  User      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, isRead, createdAt])
+}
+
+model PushSubscription {
+  id        String   @id
+  userId    String
+  endpoint  String   @unique
+  p256dh    String
+  auth      String
+  userAgent String?
+  createdAt DateTime @default(now())
+  User      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model RiskScore {
+  id           String   @id
+  studentId    String
+  collegeId    String?
+  score        Int
+  band         String
+  trend        Int
+  drivers      Json
+  narrative    String?
+  actions      Json?
+  modelVersion String   @default("risk-v1")
+  createdAt    DateTime @default(now())
+  College      College? @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  User         User     @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([collegeId, band, createdAt])
+  @@index([collegeId, score])
+  @@index([studentId, createdAt])
+}
+
+model RiskSnapshot {
+  id               String   @id
+  collegeId        String?
+  runAt            DateTime @default(now())
+  studentsScored   Int
+  avgScore         Float
+  criticalCount    Int
+  highCount        Int
+  mediumCount      Int
+  lowCount         Int
+  insufficientData Int      @default(0)
+  byDepartment     Json?
+  modelVersion     String
+  College          College? @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+
+  @@index([collegeId, runAt])
+}
+
+model Session {
+  id                             String    @id
+  userId                         String
+  refreshHash                    String    @unique
+  tokenFamily                    String
+  ip                             String?
+  userAgent                      String?
+  browser                        String?
+  os                             String?
+  device                         String?
+  expiresAt                      DateTime
+  lastActiveAt                   DateTime  @default(now())
+  revokedAt                      DateTime?
+  revokedById                    String?
+  createdAt                      DateTime  @default(now())
+  User_Session_revokedByIdToUser User?     @relation("Session_revokedByIdToUser", fields: [revokedById], references: [id])
+  User_Session_userIdToUser      User      @relation("Session_userIdToUser", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([lastActiveAt])
+  @@index([refreshHash])
+  @@index([userId, revokedAt])
+}
+
+model Setting {
+  id          String   @id
+  key         String   @unique
+  category    String   @default("general")
+  value       Json
+  updatedById String?
+  updatedAt   DateTime
+  User        User?    @relation(fields: [updatedById], references: [id])
+
+  @@index([category])
+}
+
+model StaffSubject {
+  id        String  @id
+  staffId   String
+  subjectId String
+  User      User    @relation(fields: [staffId], references: [id], onDelete: Cascade)
+  Subject   Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@unique([staffId, subjectId])
+}
+
+model StudentQuery {
+  id          String    @id
+  subjectId   String
+  studentId   String
+  message     String
+  response    String?
+  respondedBy String?
+  respondedAt DateTime?
+  isResolved  Boolean   @default(false)
+  createdAt   DateTime  @default(now())
+  User        User      @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  Subject     Subject   @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@index([studentId])
+  @@index([subjectId])
+  @@index([subjectId, studentId])
+}
+
+model StudentSubject {
+  id        String  @id
+  studentId String
+  subjectId String
+  User      User    @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  Subject   Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+
+  @@unique([studentId, subjectId])
+}
+
+model User {
+  id                                              String             @id
+  name                                            String
+  email                                           String             @unique
+  passwordHash                                    String
+  role                                            Role
+  createdAt                                       DateTime           @default(now())
+  updatedAt                                       DateTime
+  registerNumber                                  String?            @unique
+  signatureUrl                                    String?
+  collegeId                                       String?
+  customRoleId                                    String?
+  department                                      String?
+  className                                       String?
+  customClearance                                 Json?
+  passwordChangedAt                               DateTime?
+  needsPasswordChange                             Boolean?           @default(false)
+  passwordSetupToken                              String?            @unique
+  passwordSetupTokenExpires                       DateTime?
+  createdById                                     String?
+  dob                                             String?
+  disabled                                        Boolean?           @default(false)
+  deletedAt                                       DateTime?
+  failedLoginCount                                Int                @default(0)
+  lastLoginAt                                     DateTime?
+  lastLoginIp                                     String?
+  lockedUntil                                     DateTime?
+  mfaEnabled                                      Boolean            @default(false)
+  mfaSecret                                       String?
+  mfaTokens                                       String[]
+  Announcement                                    Announcement[]
+  ApiKey                                          ApiKey[]
+  Assignment                                      Assignment[]
+  AuditLog                                        AuditLog[]
+  Evaluation_Evaluation_staffIdToUser             Evaluation[]       @relation("Evaluation_staffIdToUser")
+  Evaluation_Evaluation_studentIdToUser           Evaluation[]       @relation("Evaluation_studentIdToUser")
+  ExamAttendance_ExamAttendance_scannedByIdToUser ExamAttendance[]   @relation("ExamAttendance_scannedByIdToUser")
+  ExamAttendance_ExamAttendance_studentIdToUser   ExamAttendance[]   @relation("ExamAttendance_studentIdToUser")
+  FeeRecord                                       FeeRecord?
+  HallTicket                                      HallTicket?
+  LoginHistory                                    LoginHistory[]
+  Material                                        Material[]
+  Notification                                    Notification[]
+  PushSubscription                                PushSubscription[]
+  RiskScore                                       RiskScore[]
+  Session_Session_revokedByIdToUser               Session[]          @relation("Session_revokedByIdToUser")
+  Session_Session_userIdToUser                    Session[]          @relation("Session_userIdToUser")
+  Setting                                         Setting[]
+  StaffSubject                                    StaffSubject[]
+  StudentQuery                                    StudentQuery[]
+  StudentSubject                                  StudentSubject[]
+  Subject                                         Subject[]
+  College                                         College?           @relation(fields: [collegeId], references: [id], onDelete: Cascade)
+  User                                            User?              @relation("UserToUser", fields: [createdById], references: [id])
+  other_User                                      User[]             @relation("UserToUser")
+  CustomRole                                      CustomRole?        @relation(fields: [customRoleId], references: [id])
+  UserPreference                                  UserPreference?
+
+  @@index([collegeId])
+  @@index([email, registerNumber])
+  @@index([email, role])
+  @@index([role, collegeId])
+  @@index([role])
+}
+
+model UserPreference {
+  id        String   @id
+  userId    String   @unique
+  theme     String   @default("light")
+  settings  Json?
+  createdAt DateTime @default(now())
+  updatedAt DateTime
+  User      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+enum Role {
+  MENTOR
+  STAFF
+  STUDENT
+  SUPERADMIN
+}
+
+enum SubjectType {
+  FULL_THEORY
+  FULL_LAB
+  THEORY_WITH_LAB
+}

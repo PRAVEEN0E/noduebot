@@ -1,0 +1,1786 @@
+[
+  {
+    "query": "python internal la 64 vachu final la enna score venum?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "recommend websites to practice OS problems",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "suggest reference books for computer networks",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "recommend resources for learning English communication",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "what can you do?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me a time table focusing on my weakest subject computer networks",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": [
+      "ACADEMIC_QUERY"
+    ]
+  },
+  {
+    "query": "how to study operating systems for exam in 5 days",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "give me a 12 month roadmap to master node.js",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "roadmap for becoming a cloud engineer in 1 year",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "suggest best YouTube channels for learning Python",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "does CGPA matter for interviews or skills matter more?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "how many days can I skip if my attendance is 74 right now?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "plan my studies for next one month, I have 3 internals coming",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "I want a roadmap for full stack development, where to start?",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "create a morning study routine for data structures",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me a plan focusing on DBMS for the next month",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": [
+      "GENERAL_QUERY"
+    ]
+  },
+  {
+    "query": "analyze my internal marks and attendance together and tell my performance",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "MARK_ANALYSIS",
+      "ATTENDANCE_QUERY"
+    ]
+  },
+  {
+    "query": "how to build a strong resume for campus placements?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "ROADMAP_REQUEST"
+    ]
+  },
+  {
+    "query": "best free course for java on the internet?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "CAREER_GUIDANCE"
+    ]
+  },
+  {
+    "query": "roadmap for data analyst role in 3 months",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "RESOURCE_RECOMMENDATION"
+    ]
+  },
+  {
+    "query": "ok",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "plan weekends only study schedule, weekdays I have classes",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "what happens if attendance is below minimum in final year?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "how are you today?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "roadmap for placements - which topics in which order?",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "CAREER_GUIDANCE"
+    ]
+  },
+  {
+    "query": "give me overall performance summary with risk areas",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "tell me my chances of passing TOC with 48 internal",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "I waste too much time, give me a proper daily study routine",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "make a semester long study plan with monthly targets",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me a 6 month roadmap to become a frontend developer",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "I'm struggling with pointers in C, can you help?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "my current attendance is 82, if I bunk 3 days will I fall below 75?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "mam said to prepare notes on hash tables, what all to cover?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "Can you give me notes on OS process scheduling?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "exam preparation strategy for internal 2, only 1 week left",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "how am I performing across all subjects this sem?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "which skill is more valuable in 2026 for freshers?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "GENERAL_QUERY"
+    ]
+  },
+  {
+    "query": "recommend resources for internship preparation",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "CAREER_GUIDANCE"
+    ]
+  },
+  {
+    "query": "what does SOLID principle mean in OOP?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "what happens if my attendance goes below 80 in OS?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "which website is best for learning SQL - w3schools or Codecademy?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "whatsup bro",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "I have only 70 percent attendance, will they detain me anna?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "best resources for java interview preparation",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "mark 35 out of 50 in cyber security internal, is that safe?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "make me a study plan for this semester, I have 6 subjects",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "anna, explain deadlock and how to avoid it",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "if I miss 10 more classes, what will my attendance be?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "can I manage with 74 attendance this whole semester?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "should I prepare for GATE or placements? I'm confused",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "attendance shortage vachu exam ezhudha mudiyadha?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "exam in 7 days for data structures, how to prepare?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me a roadmap to learn DSA for placements",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "RESOURCE_RECOMMENDATION"
+    ]
+  },
+  {
+    "query": "recommend books for DBMS for semester exams",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "should I take CET or off-campus placements seriously?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "tell me a joke",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "make a Friday to Sunday study plan for backlog subjects",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": [
+      "ACADEMIC_QUERY"
+    ]
+  },
+  {
+    "query": "any good free resources for learning Java full stack?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "ROADMAP_REQUEST"
+    ]
+  },
+  {
+    "query": "My AI internal is 58 percent and attendance is low, how do I prepare for exam?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "MARK_ANALYSIS",
+      "ATTENDANCE_QUERY"
+    ]
+  },
+  {
+    "query": "can you understand Tanglish?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "ano, can you explain DBMS normalization in simple words?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "can you help me?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "what should I do in 3rd year to get a good placement?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "ROADMAP_REQUEST"
+    ]
+  },
+  {
+    "query": "thank you bro",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "check my semester performance and tell weak areas",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "ACADEMIC_QUERY"
+    ]
+  },
+  {
+    "query": "I don't understand joins in SQL, can you teach me bro?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "can you give me a weekly timetable for exam preparation?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "split my 6 hours study time between maths and core subjects",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "create a study schedule for students who study only at night",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "are you a robot or human?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "recommend a structured course for DBMS from scratch",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "overall analysis of my first two years scores, predict my chances",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "lab attendance matters for final exam eligibility or only theory?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "which book is best to learn OS deeply?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "I want to get placed in a product company, what skills should I learn this semester?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "ROADMAP_REQUEST",
+      "RESOURCE_RECOMMENDATION"
+    ]
+  },
+  {
+    "query": "analyze my internal marks and tell me which subject needs most focus",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "roadmap for python with weekly milestones",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "daily timetable for 7 days before OS internal",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "is 40 in microprocessor internal enough with cgpa 7.5?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is your name?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "my roll number attendance list la 5 days absent koluthirukanga, what to do?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how to balance lab records and theory studies in a week?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "how much internal mark do I need to pass the semester overall?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "how do I know if I am ready for campus interviews?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is the scope of cybersecurity career in India?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "analyze my overall academic performance this semester",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "how to switch from testing to development career?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "ROADMAP_REQUEST"
+    ]
+  },
+  {
+    "query": "I want placement in TCS, what to prepare?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "ROADMAP_REQUEST"
+    ]
+  },
+  {
+    "query": "my internal marks are low in all subjects, am I in trouble?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "hi",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "nice",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how to become a game developer? give me a roadmap",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "is 75 percent attendance rule applicable for internal exams also?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "exam is in 10 days, how to prepare for 6 subjects?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "my marks are 55 in theory labs, overall performance analysis please",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "hii how are you",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "how to score high marks in university exams?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me a summary of important AI topics",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "I scored 62 in DBMS IA1 and 71 in IA2, what will my internal total be?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "72 out of 100 in microprocessors IA, will I pass the semester?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "what is the difference between array and linked list?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "my AI internal is 58 out of 100, is that a good score for internals?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "which online course is best for DSA with C++?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is the passing mark for internals in our college?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "is it worth doing MBA after engineering?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "I have backlogs and main exams, how to prepare both?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "exam day strategy for data structures paper to score more",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "RESOURCE_RECOMMENDATION"
+    ]
+  },
+  {
+    "query": "is specialization in AI worth it for career growth?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "ok bye",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how to manage time in exam hall for 3 hour paper?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "lol",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "TOC attendance la 85 irukku, safe ah?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "I am starting from zero, give me roadmap for app development",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "hey",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "explain Big O notation like I'm 5 years old",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me a defined roadmap for college students from year 1 to 4",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "plan 2 hours of study between data structures and aptitude",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me a first year to final year roadmap for react",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "my microprocessors internal mark is only 38, how to improve?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "previous year question papers - how to use them for exam prep?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "tell me the journey to become a DevOps engineer step by step",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "prepare me for viva exam, what questions will they ask?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "my attendance is 74 and marks are average, how am I doing overall?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "ATTENDANCE_QUERY",
+      "MARK_ANALYSIS"
+    ]
+  },
+  {
+    "query": "need help understanding time complexity examples",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "I got 58 in maths internal, is that ok?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "I want a good package, which domain should I focus on?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "make a quick revision plan for exam night",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "how to revise java the day before exam?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "which career is better after CSE, job or higher studies?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "one week prep plan for java final exam",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "suggest videos and channels for TOC preparation",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "ACADEMIC_QUERY"
+    ]
+  },
+  {
+    "query": "help me understand the core concepts of DBMS",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how does Dijkstra algorithm actually work?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "exam preparation tips for theory subjects like TOC",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "step by step roadmap for learning flutter with timeline",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "one sec",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "any good app for daily mock tests? recommend one",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "attendance minimum rule for java practicals?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how to remember formulas for exam day without panic?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "which order to learn java topics for interviews?",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "how to prepare for maths exam with only 3 days left?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "done",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "make a 7 day revision plan before my computer fundamentals exam",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "step by step plan to crack interviews in product companies",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "study plan for java with daily 2 hours target",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "what all topics in order for devops roadmap?",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "is my CGPA enough for placements or should I improve?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "CAREER_GUIDANCE"
+    ]
+  },
+  {
+    "query": "prep a performance summary for my academic review meeting",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "top scoring strategy for AI university exam",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "my teacher explains TOC too fast, can you clear my doubts?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "what should my internal be in maths to get grade A?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "recommend notes and PDFs for maths crash revision",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "I scored 48 in first IA and less in second, analyse my TOC marks",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "plan my day: I have 2 hours free in morning and 3 in evening",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I want to become a data scientist, what should I learn?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": [
+      "ROADMAP_REQUEST"
+    ]
+  },
+  {
+    "query": "path to become an AI engineer with timeline",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "how to prepare for data structures exam quickly?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "monthly roadmap to learn Java for backend development",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "make a weekly plan for OS and maths together",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I am from tier 3 college, can I still get placed well?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "my performance is degrading sem by sem, what is the reason?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "roadmap to become an expert in aiml",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "I got 23 in maths IA, can I still pass with external marks?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "recommend LeetCode alternatives for practicing problems",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "prepare plan to pass maths with 68 attendance",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "hello anna, are you there?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is the easiest way to understand TOC?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how is my performance compared to the class average?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "are you free",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "I want a government job, how to plan after engineering?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "I got 48 in java internal, how to score more in next IA?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "give me practice questions for aptitude tests",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "which units are most important for DBMS university exam?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "ACADEMIC_QUERY"
+    ]
+  },
+  {
+    "query": "analyze my performance with 62 attendance and 52 internals",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "attendance cut aaguthu, what to do now?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how are internal marks calculated with weightage for assessments?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "which platform is good for maths mock tests?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "my performance in math was good last sem, this sem attendance is low, overall how?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "ATTENDANCE_QUERY"
+    ]
+  },
+  {
+    "query": "I need a study plan that includes weekly test practice",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "my attendance is 65 and average internal marks, analyze my performance",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "how many days can I skip in a semester if attendance is calculated daily?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "my lab marks are good but theory marks are low, what does it mean?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "MARK_ANALYSIS"
+    ]
+  },
+  {
+    "query": "my attendance in computer networks is 68 only, is that enough?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "good morning",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "help me make a plan to clear my arrears this semester",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "medical leave counts for attendance or not?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "analyze which subject is pulling down my performance",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "I can't understand computer networks TCP vs UDP, please explain",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "my internal marks don't match what I expected, verify once?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "thanks for helping",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "okay noted",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "important units for java exam - which to focus?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "give me an overall performance report for my weak subjects",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "who are you?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "hello",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "recommend study material for my computer organization subject",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "ACADEMIC_QUERY"
+    ]
+  },
+  {
+    "query": "best courses for machine learning on Coursera or Udemy?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is the weightage of assignment marks in total internal?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "my attendance in computer networks is 60 percent, how to raise it to 75 before exam?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "track my performance from sem 1 to sem 4 and find weak areas",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "can you teach me microprocessors basics from zero?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "which certification helps placement the most?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "I topped IA1 but failed IA2, is there a pattern in my performance?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "MARK_ANALYSIS"
+    ]
+  },
+  {
+    "query": "my attendance in maths is 68 percent, can I sit for semester exam?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "is 38 in AI a good score or average?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "I need a simple explanation of TOC topics",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "what do companies look for in a fresher CSE student?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is the step by step path to learn machine learning from scratch?",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "RESOURCE_RECOMMENDATION"
+    ]
+  },
+  {
+    "query": "bro what is the minimum attendance to write exam?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is the full form of ACID in DBMS?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "my marks in DBMS internal only 45 marks, how to pass semester?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "EXAM_PREPARATION"
+    ]
+  },
+  {
+    "query": "make a semester by semester roadmap for python",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": []
+  },
+  {
+    "query": "explain maths concept easily for exam",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "is my overall performance good enough for a 9 CGPA?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "RESOURCE_RECOMMENDATION"
+    ]
+  },
+  {
+    "query": "core company or software company, which is best for placement?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "how much attendance percentage is compulsory for university exams?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": [
+      "ACADEMIC_QUERY"
+    ]
+  },
+  {
+    "query": "give me a performance report for semester 4",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "what is happening?",
+    "primary_intent": "GENERAL_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "explain maths unit wise for me",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "what are normal forms 1NF 2NF 3NF in simple terms?",
+    "primary_intent": "ACADEMIC_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "suggest tech blogs and YouTube for staying updated in AI",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": []
+  },
+  {
+    "query": "which is better: freelancing or full time job after college?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "is 71 percent attendance ok to write model exam?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "how to plan my week with 7 subjects to cover?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "My DBMS internal is 45 out of 100, is that passing?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Which subject am I scoring highest in?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "My average internal across all subjects is 61%, is that good?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Compare my AI and DBMS internals and tell me where I stand",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "Why is my performance better in labs than in theory internals?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Break down my internal score: how many marks from assignments and how many from tests?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Rank my subjects by internal marks from best to worst",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "My internal marks went from 70 to 45 between IA1 and IA2, what changed?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "Is my 65 average across internals above the class average?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Which two subjects should I focus on based on my internal scores?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "How much will my internal marks drop if I miss the next assignment?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Show me my internal mark trend across the last three assessments",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "my internal score in WT is 81 and SE is 70, which is better relatively?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Analyze my internal marks: am I improving or declining subject by subject?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": [
+      "PERFORMANCE_ANALYSIS"
+    ]
+  },
+  {
+    "query": "What percentage of my total internal comes from the final assessment?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "How should I divide my study time across 5 subjects?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I want to study 4 hours a day, give me a weekly plan",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How do I balance assignments and studying at the same time?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Make a daily routine where I study each subject twice a week",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I have 6 subjects, how much time per subject per day?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Create a weekly planner with 90-minute study blocks",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Give me a time management plan for the whole semester with 6 subjects",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": [
+      "MARK_ANALYSIS"
+    ]
+  },
+  {
+    "query": "How should I schedule revision along with new topics in a week?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Plan my study week: classes in the morning, free after 4 pm",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How do I split time between practical labs and theory subjects?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Build a two-week study cycle that rotates all my subjects",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I can only study 3 hours daily, plan my week across 5 subjects",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Create a monthly study calendar with weekly goals",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How should I plan my day so I don't miss any subject?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Give me a routine with dedicated slots for assignments and self study",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Which subject do I have the highest internal mark in?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "A 45 out of 100 on my DBMS internal, what does that indicate?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Compare my marks across all 5 subjects",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Am I above average in any subject?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "What is pulling down my overall internal average?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "DBMS 45, AI 58, WT 81 - rank these marks from worst to best",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "How many subjects am I below 60% in internally?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "My AI internal went from 62 to 58 across assessments, is that a problem?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "What percentage do I need in IA3 to bring my average to 65?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Which internal has the highest weightage in my total grade?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Is 68 a good internal score for a theory subject?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "My internal percentage dropped 4 points, how much did that hurt my total?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Show me the distribution of my internal scores across subjects",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Which of my internal assessments gave me the top score?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "If my IA2 score replaces IA1, what happens to my internal average?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Which of my internal scores are above 75 percent?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Tell me the highest and lowest internal percentage I have",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "How far am I from an 80% internal average right now?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "What was my internal score trend across the last three assessments?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Is my WT internal grade consistent with my other subjects?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "How do I balance studying 5 subjects in one day?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I have 4 free hours every evening, build me a study routine",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "What is a good weekly study schedule for a CSE student?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I keep procrastinating, how do I build a consistent routine?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How many hours should I study per subject per week?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Give me a Sunday-to-Saturday study timetable",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How do I divide my study time between theory and practical subjects?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "I study better at night — how should I structure my schedule?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How many hours of study is realistic for an average student daily?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Make me a daily routine that includes breaks and exercise",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "What is the best time of day to schedule difficult subjects?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How do I plan a weekly routine when I have 5 subjects to cover?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Build a balanced weekly schedule with equal time for every subject",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "My evenings are busy, how do I fit in daily study time?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "What should a typical student daily study routine look like?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How do I fit revision time into my weekly schedule?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How much time should I spend on assignments within my weekly plan?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Give me a routine for mornings and evenings that maximizes focus",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "How do I plan my study hours around my college timetable?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "What weekly schedule works for someone who studies in short bursts?",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "My AI mark is 58% — is that enough to pass the exam?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "MARK_ANALYSIS"
+    ]
+  },
+  {
+    "query": "What internal marks do I need to clear the finals comfortably?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "MARK_ANALYSIS"
+    ]
+  },
+  {
+    "query": "My DBMS score is 48, will that drag my exam result down?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "MARK_ANALYSIS"
+    ]
+  },
+  {
+    "query": "My AI mark is 58% — is that good compared to classmates?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "How does my internal score of 62 compare with my previous IA?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Is my mark in WT higher than the class average?",
+    "primary_intent": "MARK_ANALYSIS",
+    "secondary_intents": []
+  },
+  {
+    "query": "Plan my revision for the internal exam next week",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "Make an exam-focused study schedule for the next 3 days",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "How should I plan my preparation for the final exam papers?",
+    "primary_intent": "EXAM_PREPARATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "Plan my weekly study routine with fixed timings",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Schedule my daily study hours for this term",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Help me build a balanced study timetable",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Does my 68% attendance explain my bad performance?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "ATTENDANCE_QUERY"
+    ]
+  },
+  {
+    "query": "How does my attendance relate to my semester grades?",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "ATTENDANCE_QUERY"
+    ]
+  },
+  {
+    "query": "Analyze my overall standing using attendance and marks together",
+    "primary_intent": "PERFORMANCE_ANALYSIS",
+    "secondary_intents": [
+      "ATTENDANCE_QUERY"
+    ]
+  },
+  {
+    "query": "What attendance do I need to stay safe this term?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "Will 72% attendance get me debarred from internal tests?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "How many more classes can I miss before hitting 75%?",
+    "primary_intent": "ATTENDANCE_QUERY",
+    "secondary_intents": []
+  },
+  {
+    "query": "Give me a roadmap to become a data scientist after my placement season",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "CAREER_GUIDANCE"
+    ]
+  },
+  {
+    "query": "Outline the step-by-step path to a cloud architect role",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "CAREER_GUIDANCE"
+    ]
+  },
+  {
+    "query": "What order should I learn skills in for a cybersecurity career?",
+    "primary_intent": "ROADMAP_REQUEST",
+    "secondary_intents": [
+      "CAREER_GUIDANCE"
+    ]
+  },
+  {
+    "query": "Will a data science career suit my engineering background?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "Which career has better scope — AI or networks?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "Should I take a job or do higher studies for my career?",
+    "primary_intent": "CAREER_GUIDANCE",
+    "secondary_intents": []
+  },
+  {
+    "query": "Recommend resources for each topic in my study schedule",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "Which books should I keep alongside my daily study routine?",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "Suggest practice materials that fit my weekly plan",
+    "primary_intent": "RESOURCE_RECOMMENDATION",
+    "secondary_intents": [
+      "STUDY_PLAN"
+    ]
+  },
+  {
+    "query": "Plan my week with one resource per subject",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Make a study schedule that includes dedicated reading time",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  },
+  {
+    "query": "Build a routine around the courses I am enrolled in",
+    "primary_intent": "STUDY_PLAN",
+    "secondary_intents": []
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "accuracy": 0.5333333333333333,
+  "precision": 0.49136363636363634,
+  "recall": 0.535,
+  "f1": 0.4877777777777778,
+  "per_class_f1": {
+    "ACADEMIC_QUERY": 0.5714285714285714,
+    "ATTENDANCE_QUERY": 0.75,
+    "MARK_ANALYSIS": 0.0,
+    "STUDY_PLAN": 0.0,
+    "CAREER_GUIDANCE": 0.75,
+    "ROADMAP_REQUEST": 0.4444444444444444,
+    "PERFORMANCE_ANALYSIS": 0.5333333333333333,
+    "RESOURCE_RECOMMENDATION": 0.42857142857142855,
+    "EXAM_PREPARATION": 0.4,
+    "GENERAL_QUERY": 1.0
+  },
+  "test_samples": 45,
+  "prediction_distribution": {
+    "8": 5,
+    "6": 11,
+    "7": 9,
+    "4": 3,
+    "9": 5,
+    "5": 5,
+    "1": 4,
+    "0": 3
+  },
+  "epoch_history": [
+    {
+      "epoch": 0.8333333333333334,
+      "train_loss": 2.6601444244384767,
+      "eval_loss": NaN,
+      "eval_accuracy": NaN
+    },
+    {
+      "epoch": 1.0,
+      "train_loss": NaN,
+      "eval_loss": 2.6200385093688965,
+      "eval_accuracy": 0.13333333333333333
+    },
+    {
+      "epoch": 1.6666666666666665,
+      "train_loss": 2.5254985809326174,
+      "eval_loss": NaN,
+      "eval_accuracy": NaN
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": NaN,
+      "eval_loss": 2.472240447998047,
+      "eval_accuracy": 0.28888888888888886
+    },
+    {
+      "epoch": 2.5,
+      "train_loss": 2.394490623474121,
+      "eval_loss": NaN,
+      "eval_accuracy": NaN
+    },
+    {
+      "epoch": 3.0,
+      "train_loss": NaN,
+      "eval_loss": 2.294830560684204,
+      "eval_accuracy": 0.3111111111111111
+    },
+    {
+      "epoch": 3.3333333333333335,
+      "train_loss": 2.233547592163086,
+      "eval_loss": NaN,
+      "eval_accuracy": NaN
+    },
+    {
+      "epoch": 4.0,
+      "train_loss": NaN,
+      "eval_loss": 2.1478333473205566,
+      "eval_accuracy": 0.4444444444444444
+    },
+    {
+      "epoch": 4.166666666666667,
+      "train_loss": 2.0538089752197264,
+      "eval_loss": NaN,
+      "eval_accuracy": NaN
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": 1.86435546875,
+      "eval_loss": NaN,
+      "eval_accuracy": NaN
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": NaN,
+      "eval_loss": 1.9723764657974243,
+      "eval_accuracy": 0.5333333333333333
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": NaN,
+      "eval_loss": NaN,
+      "eval_accuracy": NaN
+    }
+  ],
+  "training_time_s": 915.6,
+  "train_accuracy": 0.7654
+}

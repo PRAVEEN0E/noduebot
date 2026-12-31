@@ -1,0 +1,72 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Student {
+  id                 String              @id @default(uuid())
+  name               String
+  rollNumber         String              @unique
+  department         String
+  semester           Int
+  createdAt          DateTime            @default(now())
+  attendance         Attendance[]
+  internalMarks      InternalMark[]
+  recommendationLogs RecommendationLog[]
+}
+
+model Subject {
+  id            String         @id @default(uuid())
+  name          String
+  code          String
+  department    String
+  semester      Int
+  attendances   Attendance[]
+  internalMarks InternalMark[]
+}
+
+model Attendance {
+  id         String   @id @default(uuid())
+  studentId  String
+  subjectId  String
+  percentage Float
+  updatedAt  DateTime @updatedAt
+  student    Student  @relation(fields: [studentId], references: [id])
+  subject    Subject  @relation(fields: [subjectId], references: [id])
+
+  @@index([studentId])
+}
+
+model InternalMark {
+  id             String   @id @default(uuid())
+  studentId      String
+  subjectId      String
+  mark           Float
+  maxMark        Float
+  assessmentType String
+  updatedAt      DateTime @updatedAt
+  student        Student  @relation(fields: [studentId], references: [id])
+  subject        Subject  @relation(fields: [subjectId], references: [id])
+
+  @@index([studentId])
+}
+
+model RecommendationLog {
+  id              String   @id @default(uuid())
+  studentId       String
+  query           String
+  detectedIntent  String
+  agentsUsed      String[]
+  fusedResponse   Json
+  confidenceScore Float
+  createdAt       DateTime @default(now())
+  student         Student  @relation(fields: [studentId], references: [id])
+
+  @@index([studentId])
+}
+
+

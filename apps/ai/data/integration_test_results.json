@@ -1,0 +1,381 @@
+{
+  "studentId": "CSE2021001",
+  "date": "2026-08-15T11:31:45.761Z",
+  "pass": true,
+  "results": [
+    {
+      "queryId": 1,
+      "label": "EXAM_PREPARATION + MARK_ANALYSIS",
+      "query": "My AI internal is 58% and exam is in 30 days. How do I prepare?",
+      "detectedIntent": {
+        "primary": "MARK_ANALYSIS",
+        "secondary": [
+          "EXAM_PREPARATION",
+          "PERFORMANCE_ANALYSIS",
+          "STUDY_PLAN"
+        ],
+        "confidence": 0.622
+      },
+      "expectedAgents": [
+        "learning",
+        "planning",
+        "risk"
+      ],
+      "agentsSelected": [
+        "learning",
+        "performance",
+        "planning",
+        "risk"
+      ],
+      "agentMatch": {
+        "pass": true,
+        "missing": [],
+        "extra": [
+          "performance"
+        ]
+      },
+      "confidenceScore": 0.7525,
+      "recommendationSummary": {
+        "subject": "Academic Performance",
+        "action": "Identify and address conceptual gaps in weak subjects.",
+        "confidence": 0.75,
+        "why": [
+          "Identify and address conceptual gaps in weak subjects.",
+          "Focus on improving internal marks.",
+          "Create a structured study plan.",
+          "Monitor attendance closely to avoid debarment."
+        ],
+        "target": "Improve overall standing",
+        "intent": "MARK_ANALYSIS",
+        "agents": [
+          "learning",
+          "performance",
+          "planning",
+          "risk"
+        ],
+        "evidence": []
+      },
+      "recommendationLogCreated": true
+    },
+    {
+      "queryId": 2,
+      "label": "CAREER_GUIDANCE",
+      "query": "I want to get placed in a product company. What should I do?",
+      "detectedIntent": {
+        "primary": "CAREER_GUIDANCE",
+        "secondary": [
+          "ACADEMIC_QUERY",
+          "ATTENDANCE_QUERY",
+          "EXAM_PREPARATION"
+        ],
+        "confidence": 0.794
+      },
+      "expectedAgents": [
+        "career",
+        "roadmap"
+      ],
+      "agentsSelected": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk",
+        "planning"
+      ],
+      "agentMatch": {
+        "pass": true,
+        "missing": [],
+        "extra": [
+          "learning",
+          "performance",
+          "planning",
+          "risk"
+        ]
+      },
+      "confidenceScore": 0.7825,
+      "recommendationSummary": {
+        "subject": "Academic Performance",
+        "action": "Placement readiness: MEDIUM. Data Structures & Algorithms (DSA (LeetCode Medium)); Quantitative aptitude & logical reasoning ( strong CS fundamentals); Communication & resume/portfolio. Prepare over 24 weeks targeting a product company tier.",
+        "confidence": 0.78,
+        "why": [
+          "Placement readiness: MEDIUM. Data Structures & Algorithms (DSA (LeetCode Medium)); Quantitative aptitude & logical reasoning ( strong CS fundamentals); Communication & resume/portfolio. Prepare over 24 weeks targeting a product company tier.",
+          "Phase-wise roadmap: Immediate (next 2 weeks) → Fix weak foundations: Artificial Intelligence (score > 65% in next internal); This semester → Master core stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node); Next 6 months → Full-stack build: 1 production-grade project + deployment. Technology stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node). Career target: Software Engineer / SDE.",
+          "Identify and address conceptual gaps in weak subjects.",
+          "Focus on improving internal marks.",
+          "Monitor attendance closely to avoid debarment.",
+          "Create a structured study plan."
+        ],
+        "target": "Improve overall standing",
+        "intent": "CAREER_GUIDANCE",
+        "agents": [
+          "career",
+          "roadmap",
+          "learning",
+          "performance",
+          "risk",
+          "planning"
+        ],
+        "evidence": [
+          {
+            "source": "internalMarks",
+            "value": 69.2,
+            "context": "Current internal average 69.2% → readiness Medium"
+          },
+          {
+            "source": "semester",
+            "value": 6,
+            "context": "2 semester(s) remain before placement season"
+          },
+          {
+            "source": "department",
+            "value": "CSE",
+            "context": "Domain stack for CSE"
+          },
+          {
+            "source": "semester",
+            "value": 6,
+            "context": "Semester 6"
+          },
+          {
+            "source": "department",
+            "value": "CSE",
+            "context": "Technology roadmap for CSE"
+          },
+          {
+            "source": "internalMarks",
+            "value": [
+              "Artificial Intelligence"
+            ],
+            "context": "Weak subjects to prioritize: Artificial Intelligence"
+          }
+        ]
+      },
+      "recommendationLogCreated": true
+    },
+    {
+      "queryId": 3,
+      "label": "ATTENDANCE_QUERY",
+      "query": "My CN attendance is 74%. Will I be detained?",
+      "detectedIntent": {
+        "primary": "ATTENDANCE_QUERY",
+        "secondary": [
+          "CAREER_GUIDANCE",
+          "MARK_ANALYSIS"
+        ],
+        "confidence": 0.73
+      },
+      "expectedAgents": [
+        "performance",
+        "risk"
+      ],
+      "agentsSelected": [
+        "performance",
+        "risk",
+        "career",
+        "roadmap",
+        "learning"
+      ],
+      "agentMatch": {
+        "pass": true,
+        "missing": [],
+        "extra": [
+          "career",
+          "learning",
+          "roadmap"
+        ]
+      },
+      "confidenceScore": 0.7885,
+      "recommendationSummary": {
+        "subject": "Academic Performance",
+        "action": "Focus on improving internal marks.",
+        "confidence": 0.79,
+        "why": [
+          "Focus on improving internal marks.",
+          "Monitor attendance closely to avoid debarment.",
+          "Placement readiness: MEDIUM. Data Structures & Algorithms (DSA (LeetCode Medium)); Quantitative aptitude & logical reasoning ( strong CS fundamentals); Communication & resume/portfolio. Prepare over 24 weeks targeting a product company tier.",
+          "Phase-wise roadmap: Immediate (next 2 weeks) → Fix weak foundations: Artificial Intelligence (score > 65% in next internal); This semester → Master core stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node); Next 6 months → Full-stack build: 1 production-grade project + deployment. Technology stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node). Career target: Software Engineer / SDE.",
+          "Identify and address conceptual gaps in weak subjects."
+        ],
+        "target": "Improve overall standing",
+        "intent": "ATTENDANCE_QUERY",
+        "agents": [
+          "performance",
+          "risk",
+          "career",
+          "roadmap",
+          "learning"
+        ],
+        "evidence": [
+          {
+            "source": "internalMarks",
+            "value": 69.2,
+            "context": "Current internal average 69.2% → readiness Medium"
+          },
+          {
+            "source": "semester",
+            "value": 6,
+            "context": "2 semester(s) remain before placement season"
+          },
+          {
+            "source": "department",
+            "value": "CSE",
+            "context": "Domain stack for CSE"
+          },
+          {
+            "source": "semester",
+            "value": 6,
+            "context": "Semester 6"
+          },
+          {
+            "source": "department",
+            "value": "CSE",
+            "context": "Technology roadmap for CSE"
+          },
+          {
+            "source": "internalMarks",
+            "value": [
+              "Artificial Intelligence"
+            ],
+            "context": "Weak subjects to prioritize: Artificial Intelligence"
+          }
+        ]
+      },
+      "recommendationLogCreated": true
+    },
+    {
+      "queryId": 4,
+      "label": "STUDY_PLAN",
+      "query": "How should I plan my 4-hour daily study routine for 5 subjects?",
+      "detectedIntent": {
+        "primary": "STUDY_PLAN",
+        "secondary": [
+          "EXAM_PREPARATION",
+          "ATTENDANCE_QUERY",
+          "MARK_ANALYSIS"
+        ],
+        "confidence": 0.704
+      },
+      "expectedAgents": [
+        "planning",
+        "learning"
+      ],
+      "agentsSelected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "agentMatch": {
+        "pass": true,
+        "missing": [],
+        "extra": [
+          "performance",
+          "risk"
+        ]
+      },
+      "confidenceScore": 0.7525,
+      "recommendationSummary": {
+        "subject": "Academic Performance",
+        "action": "Create a structured study plan.",
+        "confidence": 0.75,
+        "why": [
+          "Create a structured study plan.",
+          "Identify and address conceptual gaps in weak subjects.",
+          "Focus on improving internal marks.",
+          "Monitor attendance closely to avoid debarment."
+        ],
+        "target": "Improve overall standing",
+        "intent": "STUDY_PLAN",
+        "agents": [
+          "planning",
+          "learning",
+          "performance",
+          "risk"
+        ],
+        "evidence": []
+      },
+      "recommendationLogCreated": true
+    },
+    {
+      "queryId": 5,
+      "label": "ROADMAP_REQUEST",
+      "query": "Give me a complete CSE final year semester roadmap",
+      "detectedIntent": {
+        "primary": "ROADMAP_REQUEST",
+        "secondary": [
+          "PERFORMANCE_ANALYSIS",
+          "STUDY_PLAN",
+          "EXAM_PREPARATION",
+          "RESOURCE_RECOMMENDATION"
+        ],
+        "confidence": 0.667
+      },
+      "expectedAgents": [
+        "roadmap",
+        "resource"
+      ],
+      "agentsSelected": [
+        "roadmap",
+        "resource",
+        "performance",
+        "risk",
+        "planning",
+        "learning"
+      ],
+      "agentMatch": {
+        "pass": true,
+        "missing": [],
+        "extra": [
+          "learning",
+          "performance",
+          "planning",
+          "risk"
+        ]
+      },
+      "confidenceScore": 0.7675,
+      "recommendationSummary": {
+        "subject": "Academic Performance",
+        "action": "Phase-wise roadmap: Immediate (next 2 weeks) → Fix weak foundations: Artificial Intelligence (score > 65% in next internal); This semester → Master core stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node); Next 6 months → Full-stack build: 1 production-grade project + deployment. Technology stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node). Career target: Software Engineer / SDE.",
+        "confidence": 0.77,
+        "why": [
+          "Phase-wise roadmap: Immediate (next 2 weeks) → Fix weak foundations: Artificial Intelligence (score > 65% in next internal); This semester → Master core stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node); Next 6 months → Full-stack build: 1 production-grade project + deployment. Technology stack: DSA + C++/Java, DBMS + SQL, Operating Systems, Web (React/Node). Career target: Software Engineer / SDE.",
+          "Review standard textbook chapters for weak subjects.",
+          "Focus on improving internal marks.",
+          "Monitor attendance closely to avoid debarment.",
+          "Create a structured study plan.",
+          "Identify and address conceptual gaps in weak subjects."
+        ],
+        "target": "Improve overall standing",
+        "intent": "ROADMAP_REQUEST",
+        "agents": [
+          "roadmap",
+          "resource",
+          "performance",
+          "risk",
+          "planning",
+          "learning"
+        ],
+        "evidence": [
+          {
+            "source": "semester",
+            "value": 6,
+            "context": "Semester 6"
+          },
+          {
+            "source": "department",
+            "value": "CSE",
+            "context": "Technology roadmap for CSE"
+          },
+          {
+            "source": "internalMarks",
+            "value": [
+              "Artificial Intelligence"
+            ],
+            "context": "Weak subjects to prioritize: Artificial Intelligence"
+          }
+        ]
+      },
+      "recommendationLogCreated": true
+    }
+  ]
+}

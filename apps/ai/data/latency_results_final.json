@@ -1,0 +1,1195 @@
+{
+  "queries_benchmarked": 51,
+  "queries_requested": 51,
+  "mean_intent_latency_ms": 235.79,
+  "mean_context_retrieval_ms": 810.66,
+  "mean_agent_latency_ms": {
+    "career": 0.0,
+    "learning": 0.04,
+    "performance": 0.07,
+    "planning": 0.0,
+    "resource": 0.0,
+    "risk": 0.07,
+    "roadmap": 0.0
+  },
+  "mean_fusion_latency_ms": 0.971,
+  "mean_total_latency_ms": 2781.57,
+  "mean_sequential_latency_ms": 0.16,
+  "mean_parallel_latency_ms": 0.16,
+  "mean_speedup_factor": 4.412,
+  "real_mean_speedup_factor": 1.0,
+  "speedup_experiment": {
+    "simulated_agent_load_ms": 150.0,
+    "mean_sequential_ms": 695.81,
+    "mean_parallel_ms": 157.72,
+    "mean_speedup_factor": 4.412
+  },
+  "p50_total_latency_ms": 2554.61,
+  "methodology": "t1=t1 live /predict; t2=contextService Prisma probes (Neon); t3=Python mirror agents (parallel waves, sub-ms rule-based); t4=FusionEngine+ConfidenceScorer; t5=live /api/recommend; real speedup=sum(agents)/max(agents) ~1.0x because deployed agents are rule-based; mean_speedup_factor comes from a controlled orchestration experiment with simulated 150ms/agent production loads.",
+  "per_query": [
+    {
+      "query": "I topped IA1 but failed IA2, is there a pattern in my performance?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 2179.51,
+      "t2_context_ms": 793.66,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 48.295,
+      "t5_total_ms": 5419.84,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "my roll number attendance list la 5 days absent koluthirukanga, what to do?",
+      "selected_agents": [
+        "performance",
+        "risk",
+        "learning",
+        "career",
+        "roadmap"
+      ],
+      "t1_intent_ms": 2138.89,
+      "t2_context_ms": 803.17,
+      "t3_agents_ms": {
+        "performance": 0.0,
+        "learning": 0.0,
+        "career": 0.0,
+        "risk": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.022,
+      "t5_total_ms": 2557.09,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "top scoring strategy for AI university exam",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "resource",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 139.86,
+      "t2_context_ms": 861.32,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "resource": 0.0,
+        "performance": 1.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.022,
+      "t5_total_ms": 2635.1,
+      "sequential_ms": 1.0,
+      "parallel_ms": 1.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "I want a government job, how to plan after engineering?",
+      "selected_agents": [
+        "career",
+        "roadmap",
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "t1_intent_ms": 115.35,
+      "t2_context_ms": 818.5,
+      "t3_agents_ms": {
+        "career": 0.0,
+        "performance": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.03,
+      "t5_total_ms": 2554.61,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "how to build a strong resume for campus placements?",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "career",
+        "roadmap",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 131.3,
+      "t2_context_ms": 790.6,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "career": 0.0,
+        "performance": 0.0,
+        "roadmap": 0.0,
+        "risk": 1.0
+      },
+      "t4_fusion_ms": 0.028,
+      "t5_total_ms": 2550.69,
+      "sequential_ms": 1.0,
+      "parallel_ms": 1.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "give me a time table focusing on my weakest subject computer networks",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 122.02,
+      "t2_context_ms": 793.39,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.028,
+      "t5_total_ms": 3088.42,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "best courses for machine learning on Coursera or Udemy?",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "t1_intent_ms": 121.72,
+      "t2_context_ms": 789.26,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "resource": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.028,
+      "t5_total_ms": 2558.38,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "what is happening?",
+      "selected_agents": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 84.47,
+      "t2_context_ms": 792.51,
+      "t3_agents_ms": {
+        "career": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.032,
+      "t5_total_ms": 2517.85,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "how to become a game developer? give me a roadmap",
+      "selected_agents": [
+        "roadmap",
+        "resource",
+        "learning",
+        "planning"
+      ],
+      "t1_intent_ms": 112.52,
+      "t2_context_ms": 791.68,
+      "t3_agents_ms": {
+        "resource": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2546.74,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "exam preparation strategy for internal 2, only 1 week left",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "risk"
+      ],
+      "t1_intent_ms": 110.98,
+      "t2_context_ms": 795.25,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "risk": 1.0
+      },
+      "t4_fusion_ms": 0.025,
+      "t5_total_ms": 2558.82,
+      "sequential_ms": 1.0,
+      "parallel_ms": 1.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "what can you do?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "risk"
+      ],
+      "t1_intent_ms": 92.86,
+      "t2_context_ms": 799.12,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "career": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.021,
+      "t5_total_ms": 2812.61,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "check my semester performance and tell weak areas",
+      "selected_agents": [
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "t1_intent_ms": 120.29,
+      "t2_context_ms": 792.62,
+      "t3_agents_ms": {
+        "performance": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.022,
+      "t5_total_ms": 2808.56,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "recommend resources for internship preparation",
+      "selected_agents": [
+        "resource",
+        "learning",
+        "planning",
+        "risk"
+      ],
+      "t1_intent_ms": 102.91,
+      "t2_context_ms": 789.47,
+      "t3_agents_ms": {
+        "resource": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.024,
+      "t5_total_ms": 2516.26,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "TOC attendance la 85 irukku, safe ah?",
+      "selected_agents": [
+        "performance",
+        "risk",
+        "learning",
+        "career",
+        "roadmap"
+      ],
+      "t1_intent_ms": 120.07,
+      "t2_context_ms": 790.48,
+      "t3_agents_ms": {
+        "performance": 0.0,
+        "learning": 0.0,
+        "career": 0.0,
+        "risk": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.02,
+      "t5_total_ms": 2646.71,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "python internal la 64 vachu final la enna score venum?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "resource",
+        "risk"
+      ],
+      "t1_intent_ms": 108.47,
+      "t2_context_ms": 799.26,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "resource": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.024,
+      "t5_total_ms": 2540.86,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "My AI internal is 58 percent and attendance is low, how do I prepare for exam?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 150.38,
+      "t2_context_ms": 819.77,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.02,
+      "t5_total_ms": 2538.29,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "analyze which subject is pulling down my performance",
+      "selected_agents": [
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "t1_intent_ms": 100.16,
+      "t2_context_ms": 801.06,
+      "t3_agents_ms": {
+        "performance": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.028,
+      "t5_total_ms": 2799.69,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "what all topics in order for devops roadmap?",
+      "selected_agents": [
+        "roadmap",
+        "resource",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 124.77,
+      "t2_context_ms": 1084.53,
+      "t3_agents_ms": {
+        "resource": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.018,
+      "t5_total_ms": 2810.1,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "tell me my chances of passing TOC with 48 internal",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 123.36,
+      "t2_context_ms": 806.38,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2557.86,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "lol",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "planning"
+      ],
+      "t1_intent_ms": 85.51,
+      "t2_context_ms": 805.18,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "career": 0.0,
+        "planning": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.024,
+      "t5_total_ms": 2517.9,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "what is the full form of ACID in DBMS?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk",
+        "career",
+        "roadmap"
+      ],
+      "t1_intent_ms": 114.6,
+      "t2_context_ms": 788.37,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "career": 0.0,
+        "risk": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.026,
+      "t5_total_ms": 2673.4,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "which order to learn java topics for interviews?",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "t1_intent_ms": 105.59,
+      "t2_context_ms": 807.38,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "resource": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2790.35,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "I scored 62 in DBMS IA1 and 71 in IA2, what will my internal total be?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 124.62,
+      "t2_context_ms": 798.67,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 1.16
+      },
+      "t4_fusion_ms": 0.026,
+      "t5_total_ms": 2537.58,
+      "sequential_ms": 1.16,
+      "parallel_ms": 1.16,
+      "speedup": 1.0
+    },
+    {
+      "query": "give me a first year to final year roadmap for react",
+      "selected_agents": [
+        "roadmap",
+        "resource",
+        "performance",
+        "risk",
+        "planning",
+        "learning"
+      ],
+      "t1_intent_ms": 114.56,
+      "t2_context_ms": 787.79,
+      "t3_agents_ms": {
+        "resource": 0.0,
+        "performance": 0.0,
+        "planning": 0.0,
+        "learning": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.021,
+      "t5_total_ms": 2863.37,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "what is the scope of cybersecurity career in India?",
+      "selected_agents": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk",
+        "planning"
+      ],
+      "t1_intent_ms": 121.67,
+      "t2_context_ms": 796.37,
+      "t3_agents_ms": {
+        "career": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "planning": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.017,
+      "t5_total_ms": 2585.81,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "I got 23 in maths IA, can I still pass with external marks?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk",
+        "planning"
+      ],
+      "t1_intent_ms": 96.75,
+      "t2_context_ms": 795.32,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "planning": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2557.52,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "help me make a plan to clear my arrears this semester",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "risk",
+        "resource"
+      ],
+      "t1_intent_ms": 126.33,
+      "t2_context_ms": 789.03,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "resource": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.024,
+      "t5_total_ms": 2540.9,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "need help understanding time complexity examples",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "resource",
+        "career",
+        "roadmap"
+      ],
+      "t1_intent_ms": 97.54,
+      "t2_context_ms": 789.24,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "resource": 0.0,
+        "career": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.018,
+      "t5_total_ms": 2788.76,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "explain maths unit wise for me",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "resource",
+        "risk"
+      ],
+      "t1_intent_ms": 132.42,
+      "t2_context_ms": 793.06,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 1.01,
+        "performance": 0.0,
+        "resource": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.025,
+      "t5_total_ms": 2517.95,
+      "sequential_ms": 1.01,
+      "parallel_ms": 1.01,
+      "speedup": 1.0
+    },
+    {
+      "query": "medical leave counts for attendance or not?",
+      "selected_agents": [
+        "performance",
+        "risk",
+        "career",
+        "roadmap",
+        "learning"
+      ],
+      "t1_intent_ms": 106.07,
+      "t2_context_ms": 799.0,
+      "t3_agents_ms": {
+        "performance": 0.0,
+        "career": 0.0,
+        "learning": 0.0,
+        "risk": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.025,
+      "t5_total_ms": 2828.89,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "are you a robot or human?",
+      "selected_agents": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 91.31,
+      "t2_context_ms": 792.93,
+      "t3_agents_ms": {
+        "career": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.022,
+      "t5_total_ms": 2575.06,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "recommend a structured course for DBMS from scratch",
+      "selected_agents": [
+        "resource",
+        "learning",
+        "planning",
+        "risk"
+      ],
+      "t1_intent_ms": 112.93,
+      "t2_context_ms": 789.14,
+      "t3_agents_ms": {
+        "resource": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.022,
+      "t5_total_ms": 2552.94,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "my marks are 55 in theory labs, overall performance analysis please",
+      "selected_agents": [
+        "performance",
+        "risk",
+        "learning",
+        "roadmap",
+        "resource"
+      ],
+      "t1_intent_ms": 126.16,
+      "t2_context_ms": 807.8,
+      "t3_agents_ms": {
+        "performance": 0.0,
+        "learning": 0.0,
+        "resource": 0.0,
+        "risk": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.024,
+      "t5_total_ms": 8131.82,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "How should I schedule revision along with new topics in a week?",
+      "selected_agents": [
+        "career",
+        "roadmap",
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "t1_intent_ms": 2150.79,
+      "t2_context_ms": 796.02,
+      "t3_agents_ms": {
+        "career": 0.0,
+        "performance": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2496.34,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "plan my studies for next one month, I have 3 internals coming",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 117.07,
+      "t2_context_ms": 813.0,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2505.03,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "make a weekly plan for OS and maths together",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "t1_intent_ms": 112.63,
+      "t2_context_ms": 789.66,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "resource": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2541.44,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "monthly roadmap to learn Java for backend development",
+      "selected_agents": [
+        "roadmap",
+        "resource",
+        "learning",
+        "planning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 136.84,
+      "t2_context_ms": 1061.08,
+      "t3_agents_ms": {
+        "resource": 0.0,
+        "learning": 0.0,
+        "planning": 0.0,
+        "performance": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.019,
+      "t5_total_ms": 2990.95,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "Break down my internal score: how many marks from assignments and how many from tests?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 133.25,
+      "t2_context_ms": 796.73,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 1.01,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.026,
+      "t5_total_ms": 2445.13,
+      "sequential_ms": 1.01,
+      "parallel_ms": 1.01,
+      "speedup": 1.0
+    },
+    {
+      "query": "Give me a routine with dedicated slots for assignments and self study",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 119.43,
+      "t2_context_ms": 805.91,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.021,
+      "t5_total_ms": 2469.8,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "72 out of 100 in microprocessors IA, will I pass the semester?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 106.73,
+      "t2_context_ms": 793.95,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.024,
+      "t5_total_ms": 2482.72,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "previous year question papers - how to use them for exam prep?",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 156.0,
+      "t2_context_ms": 912.49,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.024,
+      "t5_total_ms": 2479.5,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "Build a two-week study cycle that rotates all my subjects",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 117.56,
+      "t2_context_ms": 787.33,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.022,
+      "t5_total_ms": 2792.32,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "How do I split time between practical labs and theory subjects?",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 116.28,
+      "t2_context_ms": 793.47,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "performance": 1.01,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.025,
+      "t5_total_ms": 2974.95,
+      "sequential_ms": 1.01,
+      "parallel_ms": 1.01,
+      "speedup": 1.0
+    },
+    {
+      "query": "which book is best to learn OS deeply?",
+      "selected_agents": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk",
+        "planning"
+      ],
+      "t1_intent_ms": 100.62,
+      "t2_context_ms": 791.76,
+      "t3_agents_ms": {
+        "career": 0.0,
+        "learning": 0.0,
+        "performance": 0.0,
+        "planning": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2429.75,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "make a quick revision plan for exam night",
+      "selected_agents": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "t1_intent_ms": 114.18,
+      "t2_context_ms": 796.0,
+      "t3_agents_ms": {
+        "planning": 0.0,
+        "learning": 0.0,
+        "resource": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.021,
+      "t5_total_ms": 2478.68,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "my microprocessors internal mark is only 38, how to improve?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 108.86,
+      "t2_context_ms": 796.53,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2446.72,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "I want a good package, which domain should I focus on?",
+      "selected_agents": [
+        "career",
+        "roadmap",
+        "performance",
+        "risk",
+        "learning"
+      ],
+      "t1_intent_ms": 117.26,
+      "t2_context_ms": 787.03,
+      "t3_agents_ms": {
+        "career": 0.0,
+        "performance": 0.0,
+        "learning": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2469.38,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "I don't understand joins in SQL, can you teach me bro?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "risk"
+      ],
+      "t1_intent_ms": 123.38,
+      "t2_context_ms": 792.35,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "career": 0.0,
+        "roadmap": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.023,
+      "t5_total_ms": 2472.85,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "my internal marks are low in all subjects, am I in trouble?",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "t1_intent_ms": 111.16,
+      "t2_context_ms": 801.38,
+      "t3_agents_ms": {
+        "learning": 1.0,
+        "performance": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.027,
+      "t5_total_ms": 3006.01,
+      "sequential_ms": 1.0,
+      "parallel_ms": 1.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "hii how are you",
+      "selected_agents": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "resource"
+      ],
+      "t1_intent_ms": 90.21,
+      "t2_context_ms": 789.26,
+      "t3_agents_ms": {
+        "learning": 0.0,
+        "performance": 0.0,
+        "career": 0.0,
+        "resource": 0.0,
+        "roadmap": 0.0
+      },
+      "t4_fusion_ms": 0.096,
+      "t5_total_ms": 2441.65,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    },
+    {
+      "query": "my attendance in computer networks is 68 only, is that enough?",
+      "selected_agents": [
+        "performance",
+        "risk",
+        "learning"
+      ],
+      "t1_intent_ms": 137.21,
+      "t2_context_ms": 788.26,
+      "t3_agents_ms": {
+        "performance": 0.0,
+        "learning": 0.0,
+        "risk": 0.0
+      },
+      "t4_fusion_ms": 0.026,
+      "t5_total_ms": 2456.18,
+      "sequential_ms": 0.0,
+      "parallel_ms": 0.0,
+      "speedup": 1.0
+    }
+  ]
+}

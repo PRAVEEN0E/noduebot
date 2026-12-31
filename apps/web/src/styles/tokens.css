@@ -1,0 +1,55 @@
+:root {
+  /* Surfaces — light */
+  --s0: #F6FAF7;
+  --s1: #FFFFFF;
+  --s2: #FFFFFF;
+  --s3: #F1F7F3;
+  --s4: #E8F5EB;
+
+  /* Borders — light */
+  --b0: #D8E8DE;
+  --b1: #D8E8DE;
+  --b2: #B8D4C2;
+  --b3: #98BFAB;
+
+  /* Text — dark on light */
+  --t0: #17211B;
+  --t1: #66736B;
+  --t2: #8A968F;
+  --t3: #B0BDB5;
+
+  /* Accent — emerald green */
+  --accent:     #22A06B;
+  --accent-dim: #168A57;
+  --accent-bg:  #E8F7EF;
+  --accent-bg2: #D4F0E2;
+
+  /* Semantic */
+  --green:      #22A06B;
+  --green-bg:   #E8F7EF;
+  --red:        #E05252;
+  --red-bg:     #FDE8E8;
+  --amber:      #D89B27;
+  --amber-bg:   #FDF6E3;
+  --blue:       #3B82F6;
+  --blue-bg:    #EBF2FE;
+
+  /* Typography */
+  --font-ui:   'Inter', system-ui, sans-serif;
+  --font-data: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Shape */
+  --r:    8px;
+  --r-lg: 14px;
+
+  /* Quiz aliases (Theme 4 light emerald) */
+  --q-accent:       var(--accent);
+  --q-accent-bg:    var(--accent-bg);
+  --q-accent-bg2:   var(--accent-bg2);
+  --q-accent-dim:   var(--accent-dim);
+  --q-accent-hover: var(--accent-dim);
+  --q-surface:      var(--s1);
+  --q-surface2:     var(--s3);
+  --q-border:       var(--b1);
+  --q-border-hover: var(--b2);
+}

@@ -1,0 +1,10 @@
+{
+  "model": "facebook/bart-large-mnli",
+  "dataset_size": 50,
+  "accuracy": 0.48,
+  "macro_precision": 0.4879960317460317,
+  "macro_recall": 0.47500000000000003,
+  "macro_f1": 0.4332010582010582,
+  "secondary_intent_recall_at_3": 0.48,
+  "latency_ms": 7590.530853271484
+}

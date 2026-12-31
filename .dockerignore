@@ -1,0 +1,13 @@
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
+**/dist
+**/venv
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/src/generated
+.git
+datasets
+apps/ai/models

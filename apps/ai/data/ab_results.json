@@ -1,0 +1,694 @@
+{
+  "evaluator": "groq:llama-3.3-70b-versatile",
+  "queries_evaluated": 30,
+  "single_agent": {
+    "completeness": 2.017,
+    "specificity": 3.55,
+    "actionability": 1.9
+  },
+  "multi_agent": {
+    "completeness": 3.9,
+    "specificity": 4.433,
+    "actionability": 4.083
+  },
+  "improvement": {
+    "completeness": 1.883,
+    "specificity": 0.883,
+    "actionability": 2.183
+  },
+  "methodology": "A = single highest-relevance agent (DynamicAgentRouter score); B = full dynamically-selected team fused by FusionEngine; scored by groq llama-3.3-70b-versatile when GROQ_API_KEY is set, else deterministic rubric.",
+  "per_query": [
+    {
+      "query": "python internal la 64 vachu final la enna score venum?",
+      "primary_intent": "RESOURCE_RECOMMENDATION",
+      "team": [
+        "learning",
+        "recommendation"
+      ],
+      "single_agent": "learning",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 4.5,
+          "specificity": 4.5,
+          "actionability": 4.5
+        }
+      }
+    },
+    {
+      "query": "what can you do?",
+      "primary_intent": "GENERAL_QUERY",
+      "team": [
+        "recommendation",
+        "performance",
+        "roadmap"
+      ],
+      "single_agent": "recommendation",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 2.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 4.5
+        }
+      }
+    },
+    {
+      "query": "give me a time table focusing on my weakest subject computer networks",
+      "primary_intent": "STUDY_PLAN",
+      "team": [
+        "roadmap",
+        "learning",
+        "performance",
+        "recommendation"
+      ],
+      "single_agent": "roadmap",
+      "scores": {
+        "A": {
+          "completeness": 2.0,
+          "specificity": 4.0,
+          "actionability": 4.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "plan my studies for next one month, I have 3 internals coming",
+      "primary_intent": "STUDY_PLAN",
+      "team": [
+        "roadmap",
+        "learning",
+        "performance",
+        "recommendation"
+      ],
+      "single_agent": "roadmap",
+      "scores": {
+        "A": {
+          "completeness": 4.0,
+          "specificity": 4.5,
+          "actionability": 4.5
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "how to build a strong resume for campus placements?",
+      "primary_intent": "CAREER_GUIDANCE",
+      "team": [
+        "recommendation",
+        "learning",
+        "performance",
+        "roadmap"
+      ],
+      "single_agent": "recommendation",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 4.0,
+          "actionability": 2.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "tell me my chances of passing TOC with 48 internal",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 2.0,
+          "specificity": 3.5,
+          "actionability": 1.0
+        }
+      }
+    },
+    {
+      "query": "exam preparation strategy for internal 2, only 1 week left",
+      "primary_intent": "EXAM_PREPARATION",
+      "team": [
+        "roadmap",
+        "performance",
+        "learning",
+        "recommendation"
+      ],
+      "single_agent": "roadmap",
+      "scores": {
+        "A": {
+          "completeness": 4.5,
+          "specificity": 5.0,
+          "actionability": 5.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "recommend resources for internship preparation",
+      "primary_intent": "RESOURCE_RECOMMENDATION",
+      "team": [
+        "learning",
+        "recommendation"
+      ],
+      "single_agent": "learning",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 2.0
+        },
+        "B": {
+          "completeness": 4.5,
+          "specificity": 4.5,
+          "actionability": 4.0
+        }
+      }
+    },
+    {
+      "query": "My AI internal is 58 percent and attendance is low, how do I prepare for exam?",
+      "primary_intent": "EXAM_PREPARATION",
+      "team": [
+        "roadmap",
+        "performance",
+        "learning",
+        "recommendation",
+        "risk"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "check my semester performance and tell weak areas",
+      "primary_intent": "PERFORMANCE_ANALYSIS",
+      "team": [
+        "performance",
+        "risk",
+        "learning",
+        "recommendation",
+        "roadmap"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "I don't understand joins in SQL, can you teach me bro?",
+      "primary_intent": "ACADEMIC_QUERY",
+      "team": [
+        "learning",
+        "performance",
+        "roadmap",
+        "recommendation"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2,
+          "specificity": 4,
+          "actionability": 1
+        },
+        "B": {
+          "completeness": 5,
+          "specificity": 5,
+          "actionability": 5
+        }
+      }
+    },
+    {
+      "query": "are you a robot or human?",
+      "primary_intent": "GENERAL_QUERY",
+      "team": [
+        "recommendation",
+        "performance",
+        "roadmap"
+      ],
+      "single_agent": "recommendation",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 4.0,
+          "actionability": 3.0
+        },
+        "B": {
+          "completeness": 1.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "recommend a structured course for DBMS from scratch",
+      "primary_intent": "RESOURCE_RECOMMENDATION",
+      "team": [
+        "learning",
+        "recommendation"
+      ],
+      "single_agent": "learning",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 4.5,
+          "specificity": 4.5,
+          "actionability": 4.0
+        }
+      }
+    },
+    {
+      "query": "which book is best to learn OS deeply?",
+      "primary_intent": "RESOURCE_RECOMMENDATION",
+      "team": [
+        "learning",
+        "recommendation"
+      ],
+      "single_agent": "learning",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 1.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 1.0,
+          "specificity": 1.0,
+          "actionability": 1.0
+        }
+      }
+    },
+    {
+      "query": "my roll number attendance list la 5 days absent koluthirukanga, what to do?",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2,
+          "specificity": 4,
+          "actionability": 1
+        },
+        "B": {
+          "completeness": 2,
+          "specificity": 4,
+          "actionability": 1
+        }
+      }
+    },
+    {
+      "query": "what is the scope of cybersecurity career in India?",
+      "primary_intent": "CAREER_GUIDANCE",
+      "team": [
+        "recommendation",
+        "learning",
+        "performance"
+      ],
+      "single_agent": "recommendation",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 1.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 1.0,
+          "specificity": 1.0,
+          "actionability": 1.0
+        }
+      }
+    },
+    {
+      "query": "my internal marks are low in all subjects, am I in trouble?",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning",
+        "risk"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 4.5,
+          "specificity": 4.5,
+          "actionability": 2.0
+        }
+      }
+    },
+    {
+      "query": "how to become a game developer? give me a roadmap",
+      "primary_intent": "ROADMAP_REQUEST",
+      "team": [
+        "roadmap",
+        "learning",
+        "performance",
+        "recommendation"
+      ],
+      "single_agent": "roadmap",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 4.0,
+          "actionability": 4.0
+        },
+        "B": {
+          "completeness": 4.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "my marks are 55 in theory labs, overall performance analysis please",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning",
+        "risk",
+        "recommendation",
+        "roadmap"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2.5,
+          "specificity": 4.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "hii how are you",
+      "primary_intent": "GENERAL_QUERY",
+      "team": [
+        "recommendation",
+        "performance",
+        "roadmap"
+      ],
+      "single_agent": "recommendation",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 4.0,
+          "actionability": 2.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "I scored 62 in DBMS IA1 and 71 in IA2, what will my internal total be?",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning",
+        "risk",
+        "recommendation",
+        "roadmap"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 2.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 4.5,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "72 out of 100 in microprocessors IA, will I pass the semester?",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning",
+        "risk",
+        "roadmap",
+        "recommendation"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 2.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 4.5,
+          "actionability": 5.0
+        }
+      }
+    },
+    {
+      "query": "lol",
+      "primary_intent": "GENERAL_QUERY",
+      "team": [
+        "recommendation",
+        "performance",
+        "roadmap"
+      ],
+      "single_agent": "recommendation",
+      "scores": {
+        "A": {
+          "completeness": 1,
+          "specificity": 4,
+          "actionability": 2
+        },
+        "B": {
+          "completeness": 5,
+          "specificity": 5,
+          "actionability": 5
+        }
+      }
+    },
+    {
+      "query": "TOC attendance la 85 irukku, safe ah?",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2,
+          "specificity": 4,
+          "actionability": 1
+        },
+        "B": {
+          "completeness": 1,
+          "specificity": 4,
+          "actionability": 1
+        }
+      }
+    },
+    {
+      "query": "give me a first year to final year roadmap for react",
+      "primary_intent": "ROADMAP_REQUEST",
+      "team": [
+        "roadmap",
+        "learning",
+        "performance",
+        "recommendation"
+      ],
+      "single_agent": "roadmap",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 4.0,
+          "actionability": 4.0
+        },
+        "B": {
+          "completeness": 1.0,
+          "specificity": 4.0,
+          "actionability": 4.0
+        }
+      }
+    },
+    {
+      "query": "my microprocessors internal mark is only 38, how to improve?",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning",
+        "roadmap"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2,
+          "specificity": 1,
+          "actionability": 1
+        },
+        "B": {
+          "completeness": 4,
+          "specificity": 4.5,
+          "actionability": 5
+        }
+      }
+    },
+    {
+      "query": "previous year question papers - how to use them for exam prep?",
+      "primary_intent": "EXAM_PREPARATION",
+      "team": [
+        "roadmap",
+        "performance",
+        "learning",
+        "recommendation"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2,
+          "specificity": 4,
+          "actionability": 1
+        },
+        "B": {
+          "completeness": 5,
+          "specificity": 5,
+          "actionability": 5
+        }
+      }
+    },
+    {
+      "query": "need help understanding time complexity examples",
+      "primary_intent": "ACADEMIC_QUERY",
+      "team": [
+        "learning",
+        "performance",
+        "roadmap",
+        "recommendation"
+      ],
+      "single_agent": "learning",
+      "scores": {
+        "A": {
+          "completeness": 1.0,
+          "specificity": 2.0,
+          "actionability": 1.0
+        },
+        "B": {
+          "completeness": 2.0,
+          "specificity": 4.0,
+          "actionability": 4.5
+        }
+      }
+    },
+    {
+      "query": "I want a good package, which domain should I focus on?",
+      "primary_intent": "MARK_ANALYSIS",
+      "team": [
+        "performance",
+        "learning",
+        "roadmap"
+      ],
+      "single_agent": "performance",
+      "scores": {
+        "A": {
+          "completeness": 2,
+          "specificity": 4,
+          "actionability": 1
+        },
+        "B": {
+          "completeness": 5,
+          "specificity": 5,
+          "actionability": 5
+        }
+      }
+    },
+    {
+      "query": "make a quick revision plan for exam night",
+      "primary_intent": "STUDY_PLAN",
+      "team": [
+        "roadmap",
+        "learning",
+        "performance",
+        "recommendation"
+      ],
+      "single_agent": "roadmap",
+      "scores": {
+        "A": {
+          "completeness": 4.5,
+          "specificity": 4.0,
+          "actionability": 4.5
+        },
+        "B": {
+          "completeness": 5.0,
+          "specificity": 5.0,
+          "actionability": 5.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1250 @@
+{
+  "intent_detection_backend": "fine-tuned BERT (apps/ai/models/bert_intent_classifier)",
+  "student_context_mock": {
+    "attendance": {
+      "DBMS": 68
+    },
+    "internalMarks": {
+      "DBMS": 58
+    }
+  },
+  "notes": [
+    "select_agents() is a 1:1 Python port of apps/api/src/services/agentRouter.ts (Sprint 6 CAPABILITY_MATRIX, including career/roadmap agents and context-coverage pruning).",
+    "Stage 2 risk is added only for risk-related intents with low attendance (< 75%).",
+    "The low-attendance mock (68%) matches the /api/recommend context fallback; career/roadmap are kept because internalMarks gives them non-zero coverage."
+  ],
+  "accuracy": {
+    "precision": 0.469,
+    "recall": 0.9739,
+    "unnecessary_activation_rate": 0.9804,
+    "avg_agents_per_query": 4.41,
+    "test_queries": 51
+  },
+  "per_intent": {
+    "ACADEMIC_QUERY": {
+      "count": 4,
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 5.0
+    },
+    "ATTENDANCE_QUERY": {
+      "count": 4,
+      "precision": 0.4667,
+      "recall": 1.0,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 4.5
+    },
+    "CAREER_GUIDANCE": {
+      "count": 4,
+      "precision": 0.35,
+      "recall": 1.0,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 5.75
+    },
+    "EXAM_PREPARATION": {
+      "count": 5,
+      "precision": 0.7533,
+      "recall": 0.9333,
+      "unnecessary_activation_rate": 0.8,
+      "avg_agents_per_query": 3.8
+    },
+    "GENERAL_QUERY": {
+      "count": 5,
+      "precision": 0.2,
+      "recall": 1.0,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 5.0
+    },
+    "MARK_ANALYSIS": {
+      "count": 8,
+      "precision": 0.625,
+      "recall": 1.0,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 3.25
+    },
+    "PERFORMANCE_ANALYSIS": {
+      "count": 4,
+      "precision": 0.5167,
+      "recall": 1.0,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 4.0
+    },
+    "RESOURCE_RECOMMENDATION": {
+      "count": 4,
+      "precision": 0.4167,
+      "recall": 0.875,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 4.5
+    },
+    "ROADMAP_REQUEST": {
+      "count": 5,
+      "precision": 0.3633,
+      "recall": 0.9,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 5.0
+    },
+    "STUDY_PLAN": {
+      "count": 8,
+      "precision": 0.4667,
+      "recall": 1.0,
+      "unnecessary_activation_rate": 1.0,
+      "avg_agents_per_query": 4.38
+    }
+  },
+  "per_query": [
+    {
+      "query": "python internal la 64 vachu final la enna score venum?",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "ACADEMIC_QUERY",
+        "RESOURCE_RECOMMENDATION",
+        "ATTENDANCE_QUERY"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "resource",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "what can you do?",
+      "true_intent": "GENERAL_QUERY",
+      "detected_intents": [
+        "ACADEMIC_QUERY",
+        "CAREER_GUIDANCE",
+        "GENERAL_QUERY",
+        "ATTENDANCE_QUERY"
+      ],
+      "ground_truth": [
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "risk"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "give me a time table focusing on my weakest subject computer networks",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "plan my studies for next one month, I have 3 internals coming",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "how to build a strong resume for campus placements?",
+      "true_intent": "CAREER_GUIDANCE",
+      "detected_intents": [
+        "EXAM_PREPARATION",
+        "CAREER_GUIDANCE",
+        "ATTENDANCE_QUERY"
+      ],
+      "ground_truth": [
+        "career",
+        "roadmap"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "career",
+        "roadmap",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.3333,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "tell me my chances of passing TOC with 48 internal",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "exam preparation strategy for internal 2, only 1 week left",
+      "true_intent": "EXAM_PREPARATION",
+      "detected_intents": [
+        "EXAM_PREPARATION",
+        "STUDY_PLAN"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning",
+        "risk"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "risk"
+      ],
+      "precision": 1.0,
+      "recall": 1.0,
+      "unnecessary_activation": false
+    },
+    {
+      "query": "recommend resources for internship preparation",
+      "true_intent": "RESOURCE_RECOMMENDATION",
+      "detected_intents": [
+        "RESOURCE_RECOMMENDATION",
+        "STUDY_PLAN",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "resource",
+        "learning"
+      ],
+      "selected": [
+        "resource",
+        "learning",
+        "planning",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "My AI internal is 58 percent and attendance is low, how do I prepare for exam?",
+      "true_intent": "EXAM_PREPARATION",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS",
+        "ATTENDANCE_QUERY"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning",
+        "risk"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 0.6667,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "check my semester performance and tell weak areas",
+      "true_intent": "PERFORMANCE_ANALYSIS",
+      "detected_intents": [
+        "PERFORMANCE_ANALYSIS",
+        "MARK_ANALYSIS",
+        "STUDY_PLAN"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "I don't understand joins in SQL, can you teach me bro?",
+      "true_intent": "ACADEMIC_QUERY",
+      "detected_intents": [
+        "ACADEMIC_QUERY",
+        "CAREER_GUIDANCE",
+        "ATTENDANCE_QUERY"
+      ],
+      "ground_truth": [
+        "learning",
+        "performance"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "risk"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "are you a robot or human?",
+      "true_intent": "GENERAL_QUERY",
+      "detected_intents": [
+        "CAREER_GUIDANCE",
+        "ACADEMIC_QUERY",
+        "ATTENDANCE_QUERY",
+        "GENERAL_QUERY"
+      ],
+      "ground_truth": [
+        "learning"
+      ],
+      "selected": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "recommend a structured course for DBMS from scratch",
+      "true_intent": "RESOURCE_RECOMMENDATION",
+      "detected_intents": [
+        "RESOURCE_RECOMMENDATION",
+        "STUDY_PLAN",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "resource",
+        "learning"
+      ],
+      "selected": [
+        "resource",
+        "learning",
+        "planning",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "which book is best to learn OS deeply?",
+      "true_intent": "RESOURCE_RECOMMENDATION",
+      "detected_intents": [
+        "CAREER_GUIDANCE",
+        "ACADEMIC_QUERY",
+        "ATTENDANCE_QUERY",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "resource",
+        "learning"
+      ],
+      "selected": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk",
+        "planning"
+      ],
+      "precision": 0.1667,
+      "recall": 0.5,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "my roll number attendance list la 5 days absent koluthirukanga, what to do?",
+      "true_intent": "ATTENDANCE_QUERY",
+      "detected_intents": [
+        "ATTENDANCE_QUERY",
+        "MARK_ANALYSIS",
+        "CAREER_GUIDANCE"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "performance",
+        "risk",
+        "learning",
+        "career",
+        "roadmap"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "what is the scope of cybersecurity career in India?",
+      "true_intent": "CAREER_GUIDANCE",
+      "detected_intents": [
+        "CAREER_GUIDANCE",
+        "ACADEMIC_QUERY",
+        "ATTENDANCE_QUERY",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "career",
+        "roadmap"
+      ],
+      "selected": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk",
+        "planning"
+      ],
+      "precision": 0.3333,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "my internal marks are low in all subjects, am I in trouble?",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "how to become a game developer? give me a roadmap",
+      "true_intent": "ROADMAP_REQUEST",
+      "detected_intents": [
+        "ROADMAP_REQUEST",
+        "RESOURCE_RECOMMENDATION",
+        "STUDY_PLAN"
+      ],
+      "ground_truth": [
+        "roadmap",
+        "resource"
+      ],
+      "selected": [
+        "roadmap",
+        "resource",
+        "learning",
+        "planning"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "my marks are 55 in theory labs, overall performance analysis please",
+      "true_intent": "PERFORMANCE_ANALYSIS",
+      "detected_intents": [
+        "PERFORMANCE_ANALYSIS",
+        "MARK_ANALYSIS",
+        "ROADMAP_REQUEST"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "performance",
+        "risk",
+        "learning",
+        "roadmap",
+        "resource"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "hii how are you",
+      "true_intent": "GENERAL_QUERY",
+      "detected_intents": [
+        "GENERAL_QUERY",
+        "ACADEMIC_QUERY",
+        "CAREER_GUIDANCE",
+        "ROADMAP_REQUEST"
+      ],
+      "ground_truth": [
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "resource"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "I scored 62 in DBMS IA1 and 71 in IA2, what will my internal total be?",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "72 out of 100 in microprocessors IA, will I pass the semester?",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "ATTENDANCE_QUERY",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "lol",
+      "true_intent": "GENERAL_QUERY",
+      "detected_intents": [
+        "GENERAL_QUERY",
+        "ACADEMIC_QUERY",
+        "CAREER_GUIDANCE",
+        "STUDY_PLAN"
+      ],
+      "ground_truth": [
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "career",
+        "roadmap",
+        "planning"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "TOC attendance la 85 irukku, safe ah?",
+      "true_intent": "ATTENDANCE_QUERY",
+      "detected_intents": [
+        "ATTENDANCE_QUERY",
+        "MARK_ANALYSIS",
+        "CAREER_GUIDANCE"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "performance",
+        "risk",
+        "learning",
+        "career",
+        "roadmap"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "give me a first year to final year roadmap for react",
+      "true_intent": "ROADMAP_REQUEST",
+      "detected_intents": [
+        "ROADMAP_REQUEST",
+        "PERFORMANCE_ANALYSIS",
+        "STUDY_PLAN",
+        "MARK_ANALYSIS"
+      ],
+      "ground_truth": [
+        "roadmap",
+        "resource"
+      ],
+      "selected": [
+        "roadmap",
+        "resource",
+        "performance",
+        "risk",
+        "planning",
+        "learning"
+      ],
+      "precision": 0.3333,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "my microprocessors internal mark is only 38, how to improve?",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "ATTENDANCE_QUERY",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "previous year question papers - how to use them for exam prep?",
+      "true_intent": "EXAM_PREPARATION",
+      "detected_intents": [
+        "EXAM_PREPARATION",
+        "STUDY_PLAN",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning",
+        "risk"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.75,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "need help understanding time complexity examples",
+      "true_intent": "ACADEMIC_QUERY",
+      "detected_intents": [
+        "ACADEMIC_QUERY",
+        "RESOURCE_RECOMMENDATION",
+        "GENERAL_QUERY",
+        "CAREER_GUIDANCE",
+        "ROADMAP_REQUEST"
+      ],
+      "ground_truth": [
+        "learning",
+        "performance"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "resource",
+        "career",
+        "roadmap"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "I want a good package, which domain should I focus on?",
+      "true_intent": "CAREER_GUIDANCE",
+      "detected_intents": [
+        "CAREER_GUIDANCE",
+        "ATTENDANCE_QUERY",
+        "ACADEMIC_QUERY"
+      ],
+      "ground_truth": [
+        "career",
+        "roadmap"
+      ],
+      "selected": [
+        "career",
+        "roadmap",
+        "performance",
+        "risk",
+        "learning"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "make a quick revision plan for exam night",
+      "true_intent": "EXAM_PREPARATION",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "RESOURCE_RECOMMENDATION",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning",
+        "risk"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "precision": 0.75,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "which order to learn java topics for interviews?",
+      "true_intent": "ROADMAP_REQUEST",
+      "detected_intents": [
+        "EXAM_PREPARATION",
+        "RESOURCE_RECOMMENDATION",
+        "STUDY_PLAN"
+      ],
+      "ground_truth": [
+        "roadmap",
+        "resource"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "precision": 0.25,
+      "recall": 0.5,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "what all topics in order for devops roadmap?",
+      "true_intent": "ROADMAP_REQUEST",
+      "detected_intents": [
+        "ROADMAP_REQUEST",
+        "RESOURCE_RECOMMENDATION",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "roadmap",
+        "resource"
+      ],
+      "selected": [
+        "roadmap",
+        "resource",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "top scoring strategy for AI university exam",
+      "true_intent": "EXAM_PREPARATION",
+      "detected_intents": [
+        "EXAM_PREPARATION",
+        "RESOURCE_RECOMMENDATION",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning",
+        "risk"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "resource",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "monthly roadmap to learn Java for backend development",
+      "true_intent": "ROADMAP_REQUEST",
+      "detected_intents": [
+        "ROADMAP_REQUEST",
+        "RESOURCE_RECOMMENDATION",
+        "STUDY_PLAN",
+        "EXAM_PREPARATION",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "roadmap",
+        "resource"
+      ],
+      "selected": [
+        "roadmap",
+        "resource",
+        "learning",
+        "planning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.3333,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "make a weekly plan for OS and maths together",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "RESOURCE_RECOMMENDATION",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "I got 23 in maths IA, can I still pass with external marks?",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "ATTENDANCE_QUERY",
+        "STUDY_PLAN",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk",
+        "planning"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "I want a government job, how to plan after engineering?",
+      "true_intent": "CAREER_GUIDANCE",
+      "detected_intents": [
+        "CAREER_GUIDANCE",
+        "ATTENDANCE_QUERY",
+        "ACADEMIC_QUERY",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "career",
+        "roadmap"
+      ],
+      "selected": [
+        "career",
+        "roadmap",
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "precision": 0.3333,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "my attendance in computer networks is 68 only, is that enough?",
+      "true_intent": "ATTENDANCE_QUERY",
+      "detected_intents": [
+        "ATTENDANCE_QUERY",
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "performance",
+        "risk",
+        "learning"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "help me make a plan to clear my arrears this semester",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "PERFORMANCE_ANALYSIS",
+        "RESOURCE_RECOMMENDATION"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk",
+        "resource"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "medical leave counts for attendance or not?",
+      "true_intent": "ATTENDANCE_QUERY",
+      "detected_intents": [
+        "ATTENDANCE_QUERY",
+        "CAREER_GUIDANCE",
+        "MARK_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "performance",
+        "risk",
+        "career",
+        "roadmap",
+        "learning"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "analyze which subject is pulling down my performance",
+      "true_intent": "PERFORMANCE_ANALYSIS",
+      "detected_intents": [
+        "PERFORMANCE_ANALYSIS",
+        "MARK_ANALYSIS",
+        "STUDY_PLAN",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "best courses for machine learning on Coursera or Udemy?",
+      "true_intent": "RESOURCE_RECOMMENDATION",
+      "detected_intents": [
+        "EXAM_PREPARATION",
+        "RESOURCE_RECOMMENDATION",
+        "STUDY_PLAN"
+      ],
+      "ground_truth": [
+        "resource",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "resource",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "I topped IA1 but failed IA2, is there a pattern in my performance?",
+      "true_intent": "PERFORMANCE_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "risk"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "what is the full form of ACID in DBMS?",
+      "true_intent": "ACADEMIC_QUERY",
+      "detected_intents": [
+        "ACADEMIC_QUERY",
+        "ATTENDANCE_QUERY",
+        "CAREER_GUIDANCE",
+        "MARK_ANALYSIS"
+      ],
+      "ground_truth": [
+        "learning",
+        "performance"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk",
+        "career",
+        "roadmap"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "what is happening?",
+      "true_intent": "GENERAL_QUERY",
+      "detected_intents": [
+        "CAREER_GUIDANCE",
+        "ACADEMIC_QUERY",
+        "ATTENDANCE_QUERY",
+        "GENERAL_QUERY"
+      ],
+      "ground_truth": [
+        "learning"
+      ],
+      "selected": [
+        "career",
+        "roadmap",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.2,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "explain maths unit wise for me",
+      "true_intent": "ACADEMIC_QUERY",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "ACADEMIC_QUERY",
+        "RESOURCE_RECOMMENDATION",
+        "EXAM_PREPARATION"
+      ],
+      "ground_truth": [
+        "learning",
+        "performance"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "resource",
+        "risk"
+      ],
+      "precision": 0.4,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "Break down my internal score: how many marks from assignments and how many from tests?",
+      "true_intent": "MARK_ANALYSIS",
+      "detected_intents": [
+        "MARK_ANALYSIS",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "performance",
+        "learning"
+      ],
+      "selected": [
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.6667,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "How should I schedule revision along with new topics in a week?",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "CAREER_GUIDANCE",
+        "ATTENDANCE_QUERY",
+        "ACADEMIC_QUERY",
+        "STUDY_PLAN"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "career",
+        "roadmap",
+        "performance",
+        "risk",
+        "learning",
+        "planning"
+      ],
+      "precision": 0.3333,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "How do I split time between practical labs and theory subjects?",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "EXAM_PREPARATION",
+        "MARK_ANALYSIS"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "Build a two-week study cycle that rotates all my subjects",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "PERFORMANCE_ANALYSIS"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    },
+    {
+      "query": "Give me a routine with dedicated slots for assignments and self study",
+      "true_intent": "STUDY_PLAN",
+      "detected_intents": [
+        "STUDY_PLAN",
+        "PERFORMANCE_ANALYSIS",
+        "MARK_ANALYSIS"
+      ],
+      "ground_truth": [
+        "planning",
+        "learning"
+      ],
+      "selected": [
+        "planning",
+        "learning",
+        "performance",
+        "risk"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "unnecessary_activation": true
+    }
+  ]
+}

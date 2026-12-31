@@ -1,0 +1,10 @@
+venv
+.venv
+__pycache__
+**/__pycache__
+.env
+.env.*
+models
+!app/models
+!app/models/**
+.pytest_cache
